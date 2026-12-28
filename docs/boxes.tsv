@@ -1,0 +1,28 @@
+# Widths are pixels, checked by the lint (tools/batches.py MEASURED, echofont, gridfont, fit), so every row is px.
+# Shots are local (work/ is not in git): v1.0 build, player's view.
+dialogue	px		work/qa/boxes/dialogue.png	speech bubble 62 px x 12 lines; every row drawn in it with tools/debug/rows.py
+ui3964	px		work/qa/boxes/config.png	title bar right of the screen name; own line not seen, shot shows the same bar with another table's line
+ui3966	px		work/qa/boxes/config.png	title bar right of the screen name; own line not seen, shot shows the same bar with another table's line
+ui4719	px		work/qa/boxes/config.png	title bar right of the screen name; own line not seen, shot shows the same bar with another table's line
+ui4390	px		work/qa/boxes/board.png	Echo name 118 px, description 172 px x 3 lines (tools/echofont.py)
+ui4695	px		work/qa/boxes/save.png	save screen lines and card
+ui4697	px		work/qa/boxes/save.png	save card, empty or damaged
+ui4700	px		work/qa/boxes/save.png	save card place name
+ui4703	px		work/qa/boxes/load.png	load screen lines and card
+ui4705	px		work/qa/boxes/load.png	load card, empty or damaged
+ui4708	px		work/qa/boxes/load.png	load card place name
+ui4711	px		work/qa/boxes/shiki.png	Shiki Card name
+ui4713	px		work/qa/boxes/shiki.png	Shiki Card effect text
+ui4716	px		work/qa/boxes/shiki.png	question on the Shiki Cards screen
+ui4729	px		work/qa/boxes/clock.png	hour under the card: drawn as a picture there, table text not seen
+ui4732	px		work/qa/boxes/config.png	title bar on Config
+ui4739	px		work/qa/boxes/glossary.png	title bar on Glossary
+ui4741	px		work/qa/boxes/glossary.png	Glossary button 112 px (tools/echofont.py)
+ui5609	px		work/qa/boxes/battle.png	battle bar 188 px; Descent header and grid: work/qa/boxes/descent.png
+ui6367	px		work/qa/boxes/popup.png	Sound Search message, 192 px
+ui6413	px		work/qa/boxes/field.png	place name on the map, 128 px
+ui6813	px		work/qa/boxes/notebook.png	Notebook event button, 112 px
+ui4388	px		work/qa/boxes/board.png	never loaded: old master copy of the menu tables; shot shows the box of the live copy (04390)
+ui4726	px		work/qa/boxes/battle.png	never loaded: copy of 05609; shot shows the box of 05609
+ui4985	px		work/qa/boxes/battle.png	never loaded: copy of 05609; shot shows the box of 05609
+ui6365	px		work/qa/boxes/battle.png	never loaded: old draft of 05609; shot shows the box of 05609

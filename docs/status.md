@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Released:** v1.0, 2026-12-28. The tools on main reproduce its ROM byte for byte (SHA-1 @SHA@).
+- **Released:** v1.0, 2026-12-28. The tools on main reproduce its ROM byte for byte (SHA-1 d64c8f74a97261a67e9319d3e3ecf55a9d168acd).
 - **Synced** with translate-retro-game 6798875 on 2026-12-28.
 - **Story review** done 2026-12-28: 12,266 of 12,266 rows read; docs/polish.md is all ticked.
 - **Checked in game for v1.0:** every dialogue row in the real bubble (`tools/debug/rows.py`; row fed in, not reached by
