@@ -5,7 +5,8 @@ column from the button's left edge across the face, then the English label is dr
 and quantised back to the texture's own palette. Recipes live in font/textures.json:
   {"08376": {"0": "Save", "2": "Load", ...}, ...}   keys = component index printed by `list`.
 Optional per-component list form: ["Label", size_px] or {"text":..., "size":..., "box":[x0,y0,x1,y1]} for a
-manual box (for text that is not a separate button, e.g. a label strip on a background).
+manual box (for text that is not a separate button, e.g. a label strip on a background). "face": [x, y] = wipe the
+same-size button at x, y instead and copy it here (for kanji that reach the border, which a wipe leaves alone).
 
 python -X utf8 tools/texedit.py list ID            # components with their boxes, and a numbered preview
 python -X utf8 tools/texedit.py preview ID OUT.png  # apply the recipe, save an enlarged preview
@@ -93,7 +94,7 @@ def apply(tid, recipe, b=None):
     """(edited RGBA image, new texture bytes); b = original texture bytes (default: work/cpk dump)."""
     b = b if b is not None else (ROOT / 'work' / 'cpk' / tid).read_bytes()
     im = tex.image(b)
-    comps = components(im)
+    comps, original = components(im), im.copy()
     for key, spec in recipe.items():
         if key.startswith('_'):
             continue
@@ -104,6 +105,11 @@ def apply(tid, recipe, b=None):
         box = tuple(spec['box']) if 'box' in spec else comps[int(key)]
         if spec.get('clear'):  # text drawn straight on a transparent area: erase to transparent
             im.paste((0, 0, 0, 0), box)
+        elif 'face' in spec:
+            (x, y), w, h = spec['face'], box[2] - box[0], box[3] - box[1]
+            face = original.crop((x, y, x + w, y + h))
+            wipe(face, (0, 0, w, h), spec.get('border', BORDER), spec.get('wipe_mode', 'column'))
+            im.paste(face, box[:2])
         elif spec.get('wipe', True):
             wipe(im, box, spec.get('border', BORDER), spec.get('wipe_mode', 'column'))
         if spec['text']:
