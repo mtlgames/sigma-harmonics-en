@@ -58,7 +58,9 @@ Seeded from the game's own term list (string table 04741, term + kana reading) a
 | 黒上の列車 | Kurogami Train | | | |
 | 娯楽室 | game room | | [Second Floor Game Room] for 【２階の娯楽室】 | Rec Room |
 | 佳子の部屋 | Yoshiko's Room | | | |
-| 梅の部屋 | Plum Room | | | |
+| 梅の部屋 | Ume's Room | | | |
+| 香散草の間 | Plum Blossom Room | | | |
+| 黒上の館ホーム | Kurogami Mansion | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |

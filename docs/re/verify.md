@@ -5,8 +5,8 @@ Checked 2026-10-11 with an end-game save (Death Movement, 1F Great Clock Chamber
   edge. Lint cap in batches.MEASURED.
 - Save/load card chapter 04695/04703 rows 30-38: ~46 px before the fixed hour column, so numerals only (I, Hidden III,
   Death). Play time font 04696/04704 keeps its own digits (latin.KEEP). Location line = 04700 (save) / 04708 (load),
-  ~92 px to the card frame (lint cap 113); 黒上の館ホーム is "Kurogami Mansion" there, "Kurogami Mansion Stop" on
-  the field label.
+  ~92 px to the card frame (lint cap 113); 黒上の館ホーム is "Kurogami Mansion" there and, since v1.0, on
+  the field label too.
 - Echo list 04390 and event list 06813 (Notebook): fine.
 - Descent screen skill grid: DONE (tools/gridfont.py). The grid reads table 05609 rows 152-223 (not 04985 or 04726)
   and draws with font 05611 (9x9 1bpp, flags 2; the header uses 04725). Descriptor table 0x20c3b58 (0x1c bytes each:

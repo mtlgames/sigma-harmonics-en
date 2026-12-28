@@ -477,7 +477,7 @@
  {
   "id": "04390:0095",
   "jp": "娯楽室には鍵が",
-  "en": "The Game Room Has a Lock..."
+  "en": "The Game Room Was Locked..."
  },
  {
   "id": "04390:0096",
@@ -877,12 +877,12 @@
  {
   "id": "04390:0175",
   "jp": "静馬の死亡",
-  "en": "Shizuma's Death"
+  "en": "Shizuma Dies"
  },
  {
   "id": "04390:0176",
   "jp": "《静馬の死亡》\\n静馬は銃で撃たれて死亡した",
-  "en": "<Shizuma's Death>\\nShizuma was shot dead."
+  "en": "<Shizuma Dies>\\nShizuma was shot dead."
  },
  {
   "id": "04390:0177",
@@ -907,12 +907,12 @@
  {
   "id": "04390:0181",
   "jp": "執事の部屋には鍵が…",
-  "en": "Lock on the Butler's Room..."
+  "en": "Butler's Room Locked..."
  },
  {
   "id": "04390:0182",
   "jp": "《執事の部屋には鍵が…》\\n執事の部屋の扉は\\n鍵が閉まっていた",
-  "en": "<Lock on the Butler's Room...>\\nThe door of the butler's\\nroom was locked."
+  "en": "<Butler's Room Locked...>\\nThe door of the butler's\\nroom was locked."
  },
  {
   "id": "04390:0183",
@@ -1637,7 +1637,7 @@
  {
   "id": "04390:0327",
   "jp": "ヒント２章１",
-  "en": "Hint II-1"
+  "en": "Hint 2-1"
  },
  {
   "id": "04390:0328",
@@ -1647,7 +1647,7 @@
  {
   "id": "04390:0329",
   "jp": "ヒント２章２",
-  "en": "Hint II-2"
+  "en": "Hint 2-2"
  },
  {
   "id": "04390:0330",
@@ -1657,7 +1657,7 @@
  {
   "id": "04390:0331",
   "jp": "ヒント２章３",
-  "en": "Hint II-3"
+  "en": "Hint 2-3"
  },
  {
   "id": "04390:0332",
@@ -1667,7 +1667,7 @@
  {
   "id": "04390:0333",
   "jp": "ヒント２章４",
-  "en": "Hint II-4"
+  "en": "Hint 2-4"
  },
  {
   "id": "04390:0334",
@@ -1677,7 +1677,7 @@
  {
   "id": "04390:0335",
   "jp": "ヒント２章５",
-  "en": "Hint II-5"
+  "en": "Hint 2-5"
  },
  {
   "id": "04390:0336",
@@ -1687,7 +1687,7 @@
  {
   "id": "04390:0337",
   "jp": "ヒント２章６",
-  "en": "Hint II-6"
+  "en": "Hint 2-6"
  },
  {
   "id": "04390:0338",
@@ -1697,7 +1697,7 @@
  {
   "id": "04390:0339",
   "jp": "ヒント２章７",
-  "en": "Hint II-7"
+  "en": "Hint 2-7"
  },
  {
   "id": "04390:0340",
@@ -1707,7 +1707,7 @@
  {
   "id": "04390:0341",
   "jp": "ヒント２章８",
-  "en": "Hint II-8"
+  "en": "Hint 2-8"
  },
  {
   "id": "04390:0342",
