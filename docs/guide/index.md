@@ -1,0 +1,36 @@
+# Sigma Harmonics: player's guide
+
+Sigma Harmonics is a mystery game with card battles. You walk through a mansion, travel between hours of the same day,
+collect clues called Echoes, and put them together to name a culprit. The game never tells you when a clue is in the wrong
+place, and it grades your answer. This guide is here for when you get stuck.
+
+It is written for the English patch v1.0. Other versions may word things differently.
+
+## Start here
+
+- To get and apply the patch, follow the [project README](../../README.md).
+- The game is played with the DS held sideways, like a book. The touch screen is on the right.
+- New to the game? Read [Basics](basics.md) first. It has no story spoilers.
+
+## Contents
+
+| Page | What it covers | Spoilers |
+|---|---|---|
+| [Basics](basics.md) | Controls, map, time travel, Echoes, battles, saving, tips | None |
+| [Walkthrough: Prelude and Movement I](walkthrough/movement-1.md) | Where to go, at what hour, every Echo, battles | Clue names are folded away |
+| [Super Reasoning](reasoning.md) | How the board works, hints and answers for the Prelude and Movement I, ranks | Answers are folded away |
+
+Anything that gives away a clue or an answer sits behind a line you have to click. Hints come in steps: a nudge, a stronger
+hint, then the answer.
+
+## Not written yet
+
+Movements II to VI, Hidden Movement III and Death Movement.
+
+## How this was checked
+
+The steps were played on the released v1.0 patch in an emulator, not on a real DS. Parts that come from the game's own files or
+text, and were not seen in play, are marked "from the game's files" or "from the in-game Glossary". Anything we could not
+settle is marked "not confirmed". No other guide was used.
+
+Words in bold are the exact words on the screen.
