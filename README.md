@@ -20,6 +20,8 @@ helps most.
 
 ## Translation status
 
+Current release: **v1.0**. Everything the game shows is translated.
+
 | Part | Status |
 |---|---|
 | Dialogue / story (bubbles laid out left-to-right) | Translated |
@@ -27,10 +29,12 @@ helps most.
 | Title screen, chapter and time cards, Super Reasoning menus, Notebook buttons | Translated |
 | Battle labels and skill names | Translated (Shiki card zodiac kanji and the 曲/技/神 icons kept; they already carry English) |
 | Staff credits | Translated |
-| Later chapters, other battles, rarely used screens | Not checked in play (a leftover Japanese label is possible) |
 
-Known issues: the font is hard to read ([#1](../../issues/1)); skill names too wide for one line use a tiny two-line
-capital font; the "Hidden Movement III" Notebook button is not verified on screen.
+Checked for v1.0: every line of dialogue in the game's speech bubble, the menus, and samples of story scenes, battles and
+Super Reasoning. The whole game has not been played from start to finish, and nothing was tested on real hardware.
+
+Known issues: some players find the font hard to read ([#1](../../issues/1)); skill names too wide for one line use a tiny
+two-line capital font.
 
 ## What's here
 

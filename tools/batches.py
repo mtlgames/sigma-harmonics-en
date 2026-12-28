@@ -101,6 +101,7 @@ MEASURED = {
                         # whole-pixel metric reads "Kurogami Mansion Stop" as 129 px, in game it ends well short (2026-10)
     '04695:003': 54,    # save/load card chapter, before the fixed hour column
     '04703:003': 54,
+    **{f'05609:{k:04d}': 108 for k in range(126, 138)},  # job name at the top of Descent: 101 px in its narrower font
     **dict.fromkeys(('04726', '04985', '05609', '06365'), 188),  # battle bar: 192 px, text starts at 3
     '06813': 112,       # Notebook event button: 122 px wide, text starts at 6
     '04700': 113,      # save/load card location line, to the card border (narrow font: ~0.82 px per lint px)
