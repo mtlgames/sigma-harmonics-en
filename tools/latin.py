@@ -71,6 +71,7 @@ def dlg_ttf():
     return _ttf(DLG_TTF, DLG_PX)
 
 
+@lru_cache(None)
 def dlg_char_adv(c):
     return SPACE_ADV if c == ' ' else round(dlg_ttf().getlength(c))
 

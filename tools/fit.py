@@ -26,6 +26,7 @@ def _ui_adv():
     return {ch: len(rows[0]) + 1 + GAP for ch, rows in g.items()}
 
 
+@lru_cache(None)
 def width(s, ui=False):
     s = CODE.sub('', s)
     if ui:
@@ -35,6 +36,8 @@ def width(s, ui=False):
 
 def hyphenate(word, limit, ui=False):
     """A word wider than the line, split into pieces that fit, each but the last ending in '-'."""
+    if width(word, ui) <= limit:
+        return [word]
     out = []
     while width(word, ui) > limit and len(word) > 1:
         piece = lambda k: word[:k] if word[k - 1] == '-' else word[:k] + '-'  # noqa: E731

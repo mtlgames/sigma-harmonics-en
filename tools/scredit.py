@@ -73,10 +73,13 @@ def encode(g, p, s, new_raw):
         return min(((j, sum((a - b) ** 2 for a, b in zip(c, pal[(q * 16 + j) % len(pal)]))) for j in range(1, 16)),
                    key=lambda r: r[1])
 
+    @functools.lru_cache(maxsize=None)
+    def nearest(c, base, n):  # index of the closest colour; 0 is transparent
+        return min(range(1, n), key=lambda j: sum((a - b) ** 2 for a, b in zip(c, pal[(base + j) % len(pal)])))
+
     for k, e in enumerate(ents):
         t, hf, vf, pi = e & 0x3FF, e >> 10 & 1, e >> 11 & 1, e >> 12
         base, n = (pi * 16, 16) if bpp == 4 else (0, len(pal))
-        cand = range(1, n)  # index 0 is transparent
         cx, cy = (k % sw) * 8, (k // sw) * 8
         src = lambda y, x: (7 - y if vf else y) * 8 + (7 - x if hf else x)  # noqa: E731
         block = [tiles[t][src(y, x)] for y in range(8) for x in range(8)]  # screen orientation
@@ -86,7 +89,7 @@ def encode(g, p, s, new_raw):
                 c = pn[cx + x, cy + y]
                 if c != po[cx + x, cy + y]:
                     changed = True
-                    block[y * 8 + x] = min(cand, key=lambda j: sum((a - b) ** 2 for a, b in zip(c, pal[(base + j) % len(pal)])))
+                    block[y * 8 + x] = nearest(c, base, n)
         if not changed:
             continue
         if bpp == 4:  # the cell may switch to the sub-palette that best fits its new pixels (e.g. light text on dark)

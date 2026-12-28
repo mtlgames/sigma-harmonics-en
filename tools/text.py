@@ -1,9 +1,12 @@
 """Extract / insert the UTF-8 string tables in data.cpk.
 
 python -X utf8 tools/text.py extract   # writes missing script/NNNNN.json only (never clobbers English)
+python -X utf8 tools/text.py left build/sigma_en.nds   # exit 1 if a table row of the built ROM is still Japanese
 Entries: {"id": "NNNNN:iiii", "jp": ..., "en": ""}. Empty "en" means untranslated -> Japanese is kept.
 """
 import json
+import re
+import struct
 import sys
 from pathlib import Path
 
@@ -18,17 +21,9 @@ SCRIPT = ROOT / 'script'
 
 
 def skill_script(name):
-    """Path of a translate-retro-game skill script (emu.py, sheet.py, ...): $RETRO_SKILL (the skill folder, e.g. a
-    clone's skills/translate-retro-game) or the newest copy the Claude Code plugin installed."""
-    import os
-    if os.environ.get('RETRO_SKILL'):
-        return Path(os.environ['RETRO_SKILL']) / 'scripts' / name
-    found = sorted(Path.home().glob(f'.claude/plugins/*/*/**/skills/translate-retro-game/scripts/{name}'),
-                   key=lambda p: p.stat().st_mtime)
-    if not found:
-        sys.exit(f'{name} not found: install the translate-retro-game plugin (/plugin) or set RETRO_SKILL to a '
-                 'clone of github.com/minhnhattonthat/translate-retro-game/skills/translate-retro-game')
-    return found[-1]
+    """Path of a translate-retro-game skill script (emu.py, sheet.py, ...); tools/skill.py finds the skill."""
+    from skill import SCRIPTS  # here, not at the top: it exits without the skill, and the build works without it
+    return Path(SCRIPTS) / name
 
 
 def load_rom():
@@ -40,6 +35,9 @@ def tables(c):
     """Yield (cpk file entry, decompressed bytes) for every string-table file."""
     for f in c.files:
         if f['usize'] < 8:
+            continue
+        first, size, second = struct.unpack('<III', c.head(f)[:12].ljust(12, b'\0'))  # cheap no before decompressing
+        if first == 0 or first % 8 or first > f['usize'] or (first > 8 and second != first + size):
             continue
         b = c.get(f)
         if strtab.is_strtab(b):
@@ -79,7 +77,20 @@ def replacements(c, script, transform=None):
     return out
 
 
+def left(built):
+    """Rows of a built ROM's string tables that still hold their Japanese (kana or kanji as in script/*.json)."""
+    c = cpk.Cpk(rom.get_cpk(Path(built).read_bytes()))
+    byid = {f['id']: f for f in c.files}
+    jp = re.compile('[぀-ヿ一-鿿]')
+    bad = [r['id'] for fid, rows in load_script().items()
+           for r, now in zip(rows, strtab.decode(c.get(byid[fid])), strict=False) if now == r['jp'] and jp.search(now)]
+    print(f'left: {len(bad)} rows still Japanese {bad[:20]}')
+    return 1 if bad else 0
+
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['left']:
+        sys.exit(left(sys.argv[2]))
     if sys.argv[1:2] == ['extract']:
         extract(force='--force' in sys.argv)
     else:

@@ -37,6 +37,13 @@ def test_strtab_roundtrip_and_script_matches_rom(orig):
     assert seen == set(script)
 
 
+@needs_rom
+def test_head_is_the_start_of_the_file(orig):
+    _, c = orig
+    for f in [f for f in c.files if f['usize'] and f['size'] != f['usize']][::200]:
+        assert c.head(f) == c.get(f)[:0x100], f['id']
+
+
 def test_utf_build_roundtrip():
     cols = [('ID', 0x52, None), ('FileSize', 0x54, None), ('Name', 0x5A, None), ('K', 0x34, 7)]
     rows = [{'ID': 1, 'FileSize': 70000, 'Name': 'a', 'K': 7}, {'ID': 2, 'FileSize': 3, 'Name': 'あ', 'K': 7}]

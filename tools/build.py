@@ -4,12 +4,15 @@ python -X utf8 tools/build.py            -> build/sigma_en.nds
 python -X utf8 tools/build.py --marker   -> build/sigma_marker.nds (every string -> "[file:idx] marker")
 python -X utf8 tools/build.py --identity -> rebuild with no edits, assert byte-identical to the original
 """
+import os
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import batches  # noqa: E402
+import check_rom  # noqa: E402
 import dlgfont  # noqa: E402
 import fit  # noqa: E402
 import gridfont  # noqa: E402
@@ -56,17 +59,31 @@ def fonts(c):
     """Every NFTR gets the ASCII glyphs it lacks."""
     out = {}
     for f in c.files:
-        if f['usize'] < 4 or c.raw(f)[:4] not in (b'RTFN', bytes(4)):
+        if f['usize'] < 4 or c.head(f)[:4] != b'RTFN':
             continue
         x = c.get(f)
-        if x[:4] != b'RTFN':
-            continue
         new = latin.add_ascii(x, condensed=f['id'] == gridfont.BANNER_FONT)
         out[f['id']] = (new, len(new))
     return out
 
 
+def _screen(args):
+    return scredit.apply(*args)[1:]
+
+
+def export(script, meta):
+    """build/text.tsv (id, box group, JP, EN as drawn) for boxes.py and qa_gate.py; build/strings.tsv (id, table<<16|row)
+    for textcover.py: tools/debug/warp.lua logs the same key for each row the game fetches."""
+    rows = [(r['id'], 'dialogue' if meta[f]['form'] == 'dlg' else f'ui{f}', f << 16 | k, r['jp'], r['en'])
+            for f, rs in script.items() for k, r in enumerate(rs) if batches.is_text(r['jp'])]
+    BUILD.mkdir(exist_ok=True)
+    (BUILD / 'text.tsv').write_text(''.join(f'{i}\t{g}\t{fit.CODE.sub("", jp)}\t{fit.CODE.sub("", en)}\n'
+                                            for i, g, _, jp, en in rows), encoding='utf-8', newline='\n')
+    (BUILD / 'strings.tsv').write_text(''.join(f'{i}\t{a:X}\n' for i, _, a, _, _ in rows), encoding='utf-8', newline='\n')
+
+
 def main(argv):
+    check_rom.check()
     data, c = text.load_rom()
     if '--identity' in argv:
         assert rom.put_cpk(data, c.build()) == data, 'identity rebuild differs'
@@ -79,6 +96,7 @@ def main(argv):
         rep, out = text.replacements(c, script, marker), BUILD / 'sigma_marker.nds'
     else:
         meta = batches.load_meta()
+        export(script, meta)
         dlg = []
         for fid, rows in script.items():
             for r in rows:
@@ -116,10 +134,11 @@ def main(argv):
     for tid, recipe in texedit.recipes().items():  # English UI textures (font/textures.json)
         _, new = texedit.apply(tid, recipe, c.get(byid[int(tid)]))
         rep[int(tid)] = (new, len(new))
-    for sid, recipe in scredit.recipes().items():  # English full-screen graphics (font/screens.json)
-        n = int(sid)
-        _, g, s = scredit.apply(*(c.get(byid[n + k]) for k in range(3)), recipe)
-        rep[n], rep[n + 2] = (g, len(g)), (s, len(s))
+    todo = [(int(sid), recipe) for sid, recipe in scredit.recipes().items()]  # English full-screen graphics (font/screens*.json)
+    with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:  # each screen is independent, ~0.4 s
+        for (n, _), (g, s) in zip(todo, ex.map(_screen, [[c.get(byid[n + k]) for k in range(3)] + [r] for n, r in todo],
+                                               chunksize=8), strict=True):
+            rep[n], rep[n + 2] = (g, len(g)), (s, len(s))
     for sid, recipe in sprite.recipes().items():  # English sprite labels (font/sprites.json)
         n = int(sid)
         g = sprite.apply(*(c.get(byid[n + k]) for k in (-1, 0, 1)), recipe)

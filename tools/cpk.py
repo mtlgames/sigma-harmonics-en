@@ -234,6 +234,14 @@ class Cpk:
     def raw(self, f):
         return self.data[f['offset']:f['offset'] + f['size']]
 
+    def head(self, f):
+        """The file's first bytes (up to 0x100) without decompressing it: CRILAYLA stores them raw after the data."""
+        b = self.raw(f)
+        if f['size'] == f['usize']:
+            return b[:0x100]
+        at = 0x10 + struct.unpack_from('<I', b, 12)[0]
+        return b[at:at + 0x100]
+
     def get(self, f):
         b = self.raw(f)
         if f['size'] != f['usize']:
