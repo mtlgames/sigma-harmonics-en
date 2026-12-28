@@ -82,6 +82,9 @@ def export(script, meta):
     (BUILD / 'strings.tsv').write_text(''.join(f'{i}\t{a:X}\n' for i, _, a, _, _ in rows), encoding='utf-8', newline='\n')
 
 
+TITLE = 'Sigma Harmonics\nSQUARE ENIX'  # console menu
+
+
 def main(argv):
     check_rom.check()
     data, c = text.load_rom()
@@ -145,7 +148,7 @@ def main(argv):
         rep[n] = (g, len(g))
     BUILD.mkdir(exist_ok=True)
     new_rom = rom.put_cpk(data, c.build(rep))
-    out.write_bytes(dlgfont.patch_arm9(new_rom) if plan else new_rom)
+    out.write_bytes(rom.menu_title(dlgfont.patch_arm9(new_rom), TITLE) if plan else new_rom)
     print(f'build: {len(rep)} files changed -> {out}')
 
 

@@ -44,6 +44,16 @@ def test_head_is_the_start_of_the_file(orig):
         assert c.head(f) == c.get(f)[:0x100], f['id']
 
 
+@needs_rom
+def test_menu_title_changes_only_the_banner_titles(orig):
+    data, _ = orig
+    b = int.from_bytes(data[0x68:0x6C], 'little')
+    assert int.from_bytes(data[b + 2:b + 4], 'little') == rom.crc16(data[b + 0x20:b + 0x840])  # same CRC as the game's own
+    new = rom.menu_title(data, 'Sigma Harmonics')
+    assert new[b + 0x340:b + 0x440].decode('utf-16le').rstrip('\0') == 'Sigma Harmonics'
+    assert new[:b + 2] == data[:b + 2] and new[b + 4:b + 0x240] == data[b + 4:b + 0x240] and new[b + 0x840:] == data[b + 0x840:]
+
+
 def test_utf_build_roundtrip():
     cols = [('ID', 0x52, None), ('FileSize', 0x54, None), ('Name', 0x5A, None), ('K', 0x34, 7)]
     rows = [{'ID': 1, 'FileSize': 70000, 'Name': 'a', 'K': 7}, {'ID': 2, 'FileSize': 3, 'Name': 'あ', 'K': 7}]

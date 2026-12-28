@@ -45,3 +45,14 @@ def put_cpk(rom, cpk):
     struct.pack_into('<I', out, 0x80, used)
     struct.pack_into('<H', out, 0x15E, crc16(out[:0x15E]))
     return bytes(out)
+
+
+def menu_title(rom, title):
+    """The title the console menu shows, in all six language slots of the banner."""
+    out = bytearray(rom)
+    b = struct.unpack_from('<I', rom, 0x68)[0]
+    new = title.encode('utf-16le').ljust(0x100, b'\0')
+    assert len(new) == 0x100, 'title over 127 characters'
+    out[b + 0x240:b + 0x840] = new * 6
+    struct.pack_into('<H', out, b + 2, crc16(out[b + 0x20:b + 0x840]))
+    return bytes(out)
