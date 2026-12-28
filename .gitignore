@@ -16,3 +16,11 @@ tools/*/
 *.dst
 *.dsv
 *.sav
+!docs/release/
+*.mss
+*.sstate
+*.ppst
+*.state
+!tools/hooks/
+!tools/asm/
+!tools/emu-config/

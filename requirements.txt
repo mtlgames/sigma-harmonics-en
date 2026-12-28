@@ -1,4 +1,5 @@
-Pillow>=10
+# pinned: Pillow 11 rounds three pixels of the redrawn screens differently, so the patch would not reproduce
+Pillow==12.0.0
 pytest>=8
 # optional, only for the arm9 research helpers (tools/arm9dis.py, tools/exp_horizontal.py)
 # ndspy>=4.2
