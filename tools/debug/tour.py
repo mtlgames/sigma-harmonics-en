@@ -120,7 +120,7 @@ def save(out, a, args):
 def room(n, a):
     out = Path(a.out) / f'r{n:03d}'
     code = emu(out, [a.rom, '--route', str(ROOT / 'tools/routes/continue.txt'), *save(out, a, ['--card', f'0xa={n}']),
-                     '--frames', '4200', '--shot-every', '60', '--smoke'])
+                     '--frames', '4200', '--shot-every', '60', '--smoke', '--timeout', '900'])
     return verdict(code, out, '')
 
 
@@ -133,7 +133,7 @@ def scene(name, a):
         route = ';'.join(f'{line.split("#")[0].strip()}' for line in
                          (ROOT / 'tools/routes/continue.txt').read_text(encoding='utf-8').splitlines()
                          if line.split('#')[0].strip()) + ';' + route
-    code = emu(out, [a.rom, '--route-str', route, *sav, '--shot-every', '60', '--smoke', *s.get('args', [])])
+    code = emu(out, [a.rom, '--route-str', route, *sav, '--shot-every', '60', '--smoke', '--timeout', '900',*s.get('args', [])])
     return verdict(code, out, '')
 
 
