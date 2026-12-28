@@ -96,7 +96,7 @@ def limit_of(row, m):
 
 
 # Term/skill lists: full names don't fit the JP-sized budget; box width unverified in game (docs/re/verify.md)
-PROVISIONAL = {4741: 156, 4726: 210}
+PROVISIONAL = {4726: 210}
 # Widths measured in game (id prefix -> px); override the budgets above
 MEASURED = {
     '06413': 129,       # field location label, 128 px to the screen edge after the dlgfont.PATCH canvas move; the
@@ -130,8 +130,8 @@ def errors(row, en, m):
         out.append('leading blank of the JP lost')
     if gridfont.is_grid(row['id']):  # skill names drawn as pixel chunks (Descent grid, battle cards)
         return out + gridfont.errors(en, gridfont.style_of(row['id']))
-    if en and echofont.is_name({**row, 'en': en}):  # Echo names: long ones are packed
-        return out + echofont.errors(en)
+    if en and row['id'].startswith(('04390', '04741')):
+        return out + echofont.errors({**row, 'en': en})
     nlines, px = limit_of(row, m)
     if m['form'] == 'dlg':
         try:

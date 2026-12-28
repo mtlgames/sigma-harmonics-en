@@ -63,7 +63,7 @@ def fonts(c):
         if f['usize'] < 4 or c.head(f)[:4] != b'RTFN':
             continue
         x = c.get(f)
-        new = latin.add_ascii(x, condensed=f['id'] == gridfont.BANNER_FONT)
+        new = latin.add_ascii(x, condensed=f['id'] == gridfont.BANNER_FONT, tight=f['id'] in echofont.TIGHT)
         out[f['id']] = (new, len(new))
     return out
 
@@ -101,7 +101,7 @@ def main(argv):
     else:
         meta = batches.load_meta()
         export(script, meta)
-        echo = echofont.Plan([r['en'] for r in script[4390] if r['en'] and echofont.is_name(r)])
+        echo = echofont.Plan(script[4390] + script[4741])
         dlg = []
         for fid, rows in script.items():
             for r in rows:
@@ -109,8 +109,7 @@ def main(argv):
                     r['en'] = fit.fit_dialogue(r['en'])
                     dlg.append(r)
                 elif r['en'] and not gridfont.is_grid(r['id']):  # grid names: see gridfont, encoded below
-                    long = echofont.is_name(r) and echofont.chunked(r['en'])
-                    r['en'] = echo.encode(r['en']) if long else to_fullwidth(r['en'])
+                    r['en'] = echo.encode(r) if echofont.chunked(r) else to_fullwidth(r['en'])
         keep = {ch for rows in script.values() for r in rows if not r['en'] for ch in r['jp']}  # still Japanese
         taken, grids = set(nftr.codes(c.get(byid[gridfont.FONT]))), {}
         for style in sorted(set(gridfont.STYLES.values())):  # chunk codes of every style share the font's free range
@@ -138,7 +137,7 @@ def main(argv):
             new = grids[style].font(new, recell=k == 0)  # the cell grows once
         rep[gridfont.FONT] = (new, len(new))
         for fid in echofont.FONTS:
-            new = echo.font(rep[fid][0])
+            new = echo.font(rep[fid][0], fid in echofont.TIGHT)
             rep[fid] = (new, len(new))
     for tid, recipe in texedit.recipes().items():  # English UI textures (font/textures.json)
         _, new = texedit.apply(tid, recipe, c.get(byid[int(tid)]))
