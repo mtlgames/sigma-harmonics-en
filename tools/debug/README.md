@@ -1,8 +1,7 @@
 # Debug tool: reach any scene without playing
 
 Everything here boots the ROM cold in the DeSmuME QA fork (`tools/desmume/`, from
-`<skill>/scripts/fetch_emu.py desmume`, <skill> = the translate-retro-game skill folder: $RETRO_SKILL or the plugin). No user save, no savestate, so it keeps working
-after every rebuild.
+`python tools/skill.py fetch_emu.py desmume`). No user save, no savestate, so it keeps working after every rebuild.
 
 ```
 python -X utf8 tools/debug/tour.py 4100 4512            # dialogue events by text table id
@@ -21,7 +20,7 @@ chapter C (0-7), `--sweep` retries every event under half shown in each chapter 
 | File | What |
 |---|---|
 | `tour.py` | Runner: events, rooms, scenes; parallel (`--jobs`), exit 1 if a case fails |
-| `warp.lua` | `TABLE=N`: when New Game loads the opening event (script 04085 + text 04086), hand it event N-1 / N instead; `CHAPTER=c` sets the save card's chapter byte as it loads (scripts branch on it). `SWAP="a=b,.."` swaps any file ids; `5915=8391` skips the opening (field at ~frame 2400). `LOADS=1` logs every file looked up. Logs `msg <slot> <row>` for each text row fetched |
+| `warp.lua` | Also logs `TEXT <table*65536+row>` for the skill's textcover.py. `TABLE=N`: when New Game loads the opening event (script 04085 + text 04086), hand it event N-1 / N instead; `CHAPTER=c` sets the save card's chapter byte as it loads (scripts branch on it). `SWAP="a=b,.."` swaps any file ids; `5915=8391` skips the opening (field at ~frame 2400). `LOADS=1` logs every file looked up. Logs `msg <slot> <row>` for each text row fetched |
 | `field.lua` | `UNLOCK=1` enables every field-menu button, `BATTLE=N` starts battle N from the field (`AT=frame`) |
 | `capture.lua` | `CAPTURE_AT=frame`: writes the live game struct (save card + state) to `<out>/game.bin` |
 | `mksave.py` | Builds a `.dsv` from a captured struct (`new`) or patches one: `--card 0xa=N` room, `--set OFF=VAL`, `--unlock` (menu + all Shiki cards); fixes both checksums |

@@ -2,7 +2,7 @@
 
 python -X utf8 tools/debug/tour.py [TABLE ..] [--rooms [N ..]] [--scenes [NAME ..]] [--rom build/sigma_en.nds]
                                     [--out work/qa/events] [--jobs 4] [--frames N] [--host 4086] [--rebase]
-                                    [--chapter C] [--sweep]
+                                    [--chapter C] [--sweep] [--resume]
 
 Events (default): TABLE is a dialogue text table id (script/NNNNN.json; its script is TABLE-1). No TABLE = every
 dialogue table in tools/tables.json. Each run starts New Game; warp.lua swaps the opening event's files for the
@@ -12,10 +12,12 @@ Rooms (--rooms): N is the room byte of the save card (scenario script 5914+N). N
 struct is captured once from a New Game run (OUT/base/game.bin; --rebase redoes it), mksave.py turns it into a
 save with that room, and the run Continues from it (tools/routes/continue.txt).
 Scenes (--scenes): named screens from tools/debug/scenes.json (field, battle, menu, descent, ...). No NAME = all.
-Per case: OUT/<id>/f*.png, sheet.png (frames after the warp), log.txt. OUT/report.tsv: id, result (ok [rows shown/total,
+--resume: skip cases already ok on this very ROM (OUT/<id>/done.txt), so a killed tour goes on where it died.
+Per case: OUT/<id>/f*.png, sheet.png (frames after the warp, turned to the player's view), log.txt. OUT/report.tsv: id, result (ok [rows shown/total,
 missing rows] / no-warp / blank / exit N). Exit 1 if any case is not ok. Read the sheets: ok only means it ran and showed a picture.
 """
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -41,19 +43,19 @@ def all_rooms(rom):
     import cpk
     import rom as romfs
     c = cpk.Cpk(romfs.get_cpk(Path(rom).read_bytes()))
-    sig = {f['id'] for f in c.files if f['usize'] and c.get(f)[:8] == b'Sigma000'}
+    sig = {f['id'] for f in c.files if f['usize'] and c.head(f)[:8] == b'Sigma000'}
     return [n for n in range(1, 256) if 5914 + n in sig and 5914 + n < 6060]
 
 
 def emu(out, args):
-    cmd = [sys.executable, '-X', 'utf8', str(EMU), *args, '--out', str(out)]
+    cmd = [sys.executable, '-X', 'utf8', str(EMU), *args, '--out', str(out), '--stall', '300']
     return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True).returncode
 
 
 def verdict(code, out, need):
     log = (out / 'log.txt').read_text(encoding='utf-8', errors='replace') if (out / 'log.txt').exists() else ''
     if any(out.glob('f*.png')):
-        subprocess.run([sys.executable, str(SHEET), str(out), '--from', '2000', '--changed', '0.02', '--max', '24'],
+        subprocess.run([sys.executable, str(SHEET), str(out), '--from', '2000', '--changed', '0.02', '--max', '24', '--rotate', '270'],
                        cwd=ROOT, capture_output=True)
     return 'blank' if code == 3 else f'exit {code}' if code else 'no-warp' if need not in log else 'ok'
 
@@ -148,6 +150,7 @@ def main():
     ap.add_argument('--chapter', type=int, help='events: save-card chapter byte (0-7) to play them in')
     ap.add_argument('--sweep', action='store_true', help='events showing under half their rows: retry chapters 0-7')
     ap.add_argument('--rebase', action='store_true')
+    ap.add_argument('--resume', action='store_true')
     a = ap.parse_args()
     a.out = a.out or ('work/qa/scenes' if a.scenes is not None else 'work/qa/rooms' if a.rooms else 'work/qa/events')
     if a.scenes is not None:
@@ -159,8 +162,14 @@ def main():
     else:
         ids, fn, name = a.ids or dialogue_tables(), event, '{:05d}'
 
+    sha = hashlib.sha1((ROOT / a.rom).read_bytes()).hexdigest()
+
     def one(i):
-        res = fn(i, a)
+        done = Path(a.out) / name.format(i) / 'done.txt'
+        old = done.read_text(encoding='utf-8').split('\t') if a.resume and done.exists() else []
+        res = old[1] if old[:1] == [sha] else fn(i, a)
+        if res.startswith('ok'):
+            done.write_text(f'{sha}\t{res}', encoding='utf-8')
         print(name.format(i), res, flush=True)
         return i, res
 

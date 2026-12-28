@@ -1,4 +1,4 @@
-# Sigma Harmonics (Nintendo DS) - English patch v0.9.1 (beta)
+# Sigma Harmonics (Nintendo DS) - English patch v{VERSION} (beta)
 
 Unofficial fan translation of **Sigma Harmonics** (シグマ ハーモニクス, Square Enix / Think Garage, 2008) into English.
 This is a patch only. It contains no game data; you need your own dump of the Japanese game.
@@ -12,14 +12,11 @@ This is a patch only. It contains no game data; you need your own dump of the Ja
 
 ## How to apply
 1. You need the Japanese ROM: `Sigma Harmonics (Japan).nds`
-   - size 134,217,728 bytes
-   - CRC32 `81c7d250`
-   - MD5 `721cf278bf87208f35ab77d51b1459c0`
-   - SHA-1 `7b37857acc91704d05f3c90143cbf8e972c54ffd`
-2. Apply `Sigma_Harmonics_EN_v0.9.1.xdelta` with an xdelta patcher (xdelta3 command line, [xdelta UI](https://www.romhacking.net/utilities/598/), Delta Patcher):
-   `xdelta3 -d -s "Sigma Harmonics (Japan).nds" Sigma_Harmonics_EN_v0.9.1.xdelta "Sigma Harmonics (English).nds"`
-3. The patched ROM should be: CRC32 `0322fc69`, MD5 `626cfb3d9e406c70abfa778968401b1a`,
-   SHA-1 `8550cfa475e05341d093562fe5c2bcad326d2ee2`.
+   - {BASE}
+   - MD5 721cf278bf87208f35ab77d51b1459c0
+2. Apply `Sigma_Harmonics_EN_v{VERSION}.xdelta` with an xdelta patcher (xdelta3 command line, [xdelta UI](https://www.romhacking.net/utilities/598/), Delta Patcher):
+   `xdelta3 -d -s "Sigma Harmonics (Japan).nds" Sigma_Harmonics_EN_v{VERSION}.xdelta "Sigma Harmonics (English).nds"`
+3. The patched ROM should be: {PATCHED}.
 
 Start a **new game or load a save** with the patched ROM. Existing save files work (checked with an end-game save);
 savestates made with another build do not.

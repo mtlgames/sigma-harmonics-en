@@ -17,7 +17,11 @@ local shown, active = {}, not TABLE -- with TABLE, count only rows fetched after
 L.on_exec(0x2069ed4, function()
   if not active then return end
   local k = string.format("msg %d %d", memory.getregister("arm9.r2"), memory.getregister("arm9.r3"))
-  if not shown[k] then shown[k] = true; L.log(k) end
+  if shown[k] then return end
+  shown[k] = true
+  L.log(k)
+  -- textcover.py line; build/strings.tsv holds the same key (table * 65536 + row)
+  if TABLE and memory.getregister("arm9.r2") == 2 then L.log(string.format("TEXT %X", TABLE * 65536 + memory.getregister("arm9.r3"))) end
 end)
 local hits = 0
 L.on_exec(0x2089970, function()
