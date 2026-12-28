@@ -37,47 +37,47 @@
  {
   "id": "04420:0007",
   "jp": "大逢魔は\\n$c02１４時$c00の【娯楽室】\\nにいるはずだ",
-  "en": "The Great Ouma should be in the [Game Room] at $c0214 o'clock$c00."
+  "en": "The Great Ouma should be in the [Game Room] at $c0214:00$c00."
  },
  {
   "id": "04420:0008",
   "jp": "大逢魔は\\n$c02１６時$c00の【佳子の部屋】\\nにいるはずだ",
-  "en": "The Great Ouma should be in [Yoshiko's Room] at $c0216 o'clock$c00."
+  "en": "The Great Ouma should be in [Yoshiko's Room] at $c0216:00$c00."
  },
  {
   "id": "04420:0009",
   "jp": "大逢魔は\\n$c02１７時$c00の【芙蓉の部屋】\\nにいるはずだ",
-  "en": "The Great Ouma should be in [Fuyou's Room] at $c0217 o'clock$c00."
+  "en": "The Great Ouma should be in [Fuyou's Room] at $c0217:00$c00."
  },
  {
   "id": "04420:0010",
   "jp": "大逢魔は\\n$c02１６時$c00の【静馬の部屋】\\nにいるはずだ",
-  "en": "The Great Ouma should be in [Shizuma's Room] at $c0216 o'clock$c00."
+  "en": "The Great Ouma should be in [Shizuma's Room] at $c0216:00$c00."
  },
  {
   "id": "04420:0011",
   "jp": "大逢魔は\\n$c02１８時$c00の【竹の部屋】\\nにいるはずだ",
-  "en": "The Great Ouma should be in [Take's Room] at $c0218 o'clock$c00."
+  "en": "The Great Ouma should be in [Take's Room] at $c0218:00$c00."
  },
  {
   "id": "04420:0012",
   "jp": "大逢魔は\\n$c02１９時$c00の【中庭】\\nにいるはずだ",
-  "en": "The Great Ouma should be in the [Courtyard] at $c0219 o'clock$c00."
+  "en": "The Great Ouma should be in the [Courtyard] at $c0219:00$c00."
  },
  {
   "id": "04420:0013",
   "jp": "大逢魔は\\n$c02２０時$c00の【倉庫】\\nにいるはずだ",
-  "en": "The Great Ouma should be in the [Storehouse] at $c0220 o'clock$c00."
+  "en": "The Great Ouma should be in the [Storehouse] at $c0220:00$c00."
  },
  {
   "id": "04420:0014",
   "jp": "大逢魔は\\n$c02１３時$c00の【梅の部屋】\\nにいるはずだ",
-  "en": "The Great Ouma should be in the [Plum Room] at $c0213 o'clock$c00."
+  "en": "The Great Ouma should be in the [Plum Room] at $c0213:00$c00."
  },
  {
   "id": "04420:0015",
   "jp": "大逢魔は\\n$c02２１時$c00の【駅ホーム】\\nにいるはずだ",
-  "en": "The Great Ouma should be on the [Station Platform] at $c0221 o'clock$c00."
+  "en": "The Great Ouma should be on the [Station Platform] at $c0221:00$c00."
  },
  {
   "id": "04420:0016",
@@ -132,7 +132,7 @@
  {
   "id": "04420:0026",
   "jp": "麟$c02殺害$c00の犯人が執事では\\nないことは、譲葉の力で\\n証明されてしまった",
-  "en": "The Yuzuriha power has gone and proven the butler is not who $c02murdered$c00 Rin."
+  "en": "The Yuzuriha power has proven that the butler is not who $c02murdered$c00 Rin."
  },
  {
   "id": "04420:0027",

@@ -412,7 +412,7 @@
  {
   "id": "04390:0082",
   "jp": "《静馬は居間に》\\n静馬は食事の前から居間にいた",
-  "en": "<Shizuma in the Living Room>\\nHe was there since before the meal."
+  "en": "<Shizuma in the Living Room>\\nShizuma was there before the meal."
  },
  {
   "id": "04390:0083",
@@ -1012,7 +1012,7 @@
  {
   "id": "04390:0202",
   "jp": "《ユリ子は銃声後に死亡》\\nユリ子が死亡したのは、\\n銃声が聞こえた時間より後",
-  "en": "<Yuriko Died After the Gunshot>\\nYuriko died later than\\nthe gunshot was heard."
+  "en": "<Yuriko Died After the Gunshot>\\nYuriko died after\\nthe gunshot was heard."
  },
  {
   "id": "04390:0203",
@@ -1457,12 +1457,12 @@
  {
   "id": "04390:0291",
   "jp": "ユリ子の発見",
-  "en": "Yuriko Finds the Body"
+  "en": "Yuriko's Discovery"
  },
  {
   "id": "04390:0292",
   "jp": "《ユリ子の発見》\\nユリ子は執事の部屋で\\n何かをみつけた",
-  "en": "<Yuriko Finds the Body>\\nYuriko found something\\nin the butler's room."
+  "en": "<Yuriko's Discovery>\\nYuriko found something\\nin the butler's room."
  },
  {
   "id": "04390:0293",
@@ -1922,7 +1922,7 @@
  {
   "id": "04390:0384",
   "jp": "《式を飛ばすねね》\\n静馬に頼まれ、連絡用の\\n式を飛ばすねね",
-  "en": "<Nene Sends a Shikigami>"
+  "en": "<Nene Sends a Shikigami>\\nAsked by Shizuma, Nene sends\\noff a shikigami as a message."
  },
  {
   "id": "04390:0385",
@@ -1952,7 +1952,7 @@
  {
   "id": "04390:0390",
   "jp": "《麟がみつけた母…》\\n娯楽室の隅で麟は、\\n惨殺された母親を発見した…",
-  "en": "<Mother Found by Rin...>\\nIn a corner of the game room,\\nRin found the mother brutally slain..."
+  "en": "<Mother Found by Rin...>\\nIn a corner of the game room,\\nRin found his mother brutally slain..."
  },
  {
   "id": "04390:0391",
@@ -2052,7 +2052,7 @@
  {
   "id": "04390:0410",
   "jp": "(2) 大婆死亡時の３人のアリバイ\\n死んでいる人物がいれば\\nその死がアリバイとなる……",
-  "en": "(2) The three's alibis at Obaba's death\\nIf someone is already dead,\\nthat death becomes an alibi..."
+  "en": "(2) Alibis of the three at Obaba's death\\nIf someone is already dead,\\nthat death becomes an alibi..."
  },
  {
   "id": "04390:0411",
@@ -2127,7 +2127,7 @@
  {
   "id": "04390:0425",
   "jp": "ここは黒上の家",
-  "en": "This Is the Kurogami Home"
+  "en": "This Is the Kurogami Mansion"
  },
  {
   "id": "04390:0426",
