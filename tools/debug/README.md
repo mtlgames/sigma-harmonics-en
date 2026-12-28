@@ -20,6 +20,7 @@ chapter C (0-7), `--sweep` retries every event under half shown in each chapter 
 | File | What |
 |---|---|
 | `tour.py` | Runner: events, rooms, scenes; parallel (`--jobs`), exit 1 if a case fails |
+| `rows.py`, `rows.lua` | Every dialogue row in the real bubble without its scene (~2 h for all 9,479; `--only ID,..` for a few) |
 | `warp.lua` | Also logs `TEXT <table*65536+row>` for the skill's textcover.py. `TABLE=N`: when New Game loads the opening event (script 04085 + text 04086), hand it event N-1 / N instead; `CHAPTER=c` sets the save card's chapter byte as it loads (scripts branch on it). `SWAP="a=b,.."` swaps any file ids; `5915=8391` skips the opening (field at ~frame 2400). `LOADS=1` logs every file looked up. Logs `msg <slot> <row>` for each text row fetched |
 | `field.lua` | `UNLOCK=1` enables every field-menu button, `BATTLE=N` starts battle N from the field (`AT=frame`) |
 | `capture.lua` | `CAPTURE_AT=frame`: writes the live game struct (save card + state) to `<out>/game.bin` |

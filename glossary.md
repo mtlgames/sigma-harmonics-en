@@ -138,8 +138,8 @@ Seeded from the game's own term list (string table 04741, term + kana reading) a
   歴史を導く剣匠 -> History-Guiding Swordmaster; 神聖機関銃少女 -> Holy Machine-Gun Girl; 天然少女剣士 -> Airhead Swordgirl;
   麗しの魔法娘々 -> Lovely Magical Nyan-Nyan; 月弓シグマ -> Sigma Tsukiyumi; 月弓音音 -> Nene Tsukiyumi; 黒上ゆう -> Yuu Kurogami;
   黒上のシグマ -> Sigma of the Kurogami; 調律者・シグマ -> Tuner: Sigma; 時の爆発 -> Time Explosion; 倍音 -> overtones.
-- Job names at the top of the Descent screen (05609 rows 126-137) have 101 px, so long ones are shortened there only:
-  Cleaving Knight, Swordmaster, Machine-Gun Girl, Truth Gunner, Card Wielder, Magical Nyan-Nyan.
+- Job names at the top of the Descent screen (05609 rows 126-137) have 98 px, so long ones are shortened there only:
+  Cleaving Knight, Swordmaster, Adventure Sniper, Machine-Gun Girl, Truth Gunner, Card Wielder, Magical Nyan-Nyan.
 - b018-b025 玉突き -> billiards ("ball game" joke); ハーモニクス（平行世界） -> Harmonics (parallel worlds); ～ふう tic -> "-fuu" (e.g. "Who-fuu?");
   現国 -> Japanese class; 予鈴 -> warning bell; 無言 (Fumyu) -> ...Silence.; 仰天 -> Astonishment.; 吃驚仰天 -> Surprised and astounded.;
   分からんちん -> Clueless.; ゆーっち -> Yuu-cchi; りんりん -> Rin-Rin; しぐっち -> Sigu-cchi; 小婆ちゃん -> Little Granny;
