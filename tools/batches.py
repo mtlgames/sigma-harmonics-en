@@ -5,7 +5,10 @@ python -X utf8 tools/batches.py split [--chars 3500]   # work/tl/bNNN.tsv + buil
 python -X utf8 tools/batches.py check bNNN      # validate work/tl/bNNN.out.tsv; prints OK or errors
 python -X utf8 tools/batches.py merge bNNN      # check, then write English into script/*.json (+ exact-duplicate JP)
 python -X utf8 tools/batches.py pairs bNNN      # work/tl/bNNN.pairs.txt for the reviewer
-python -X utf8 tools/batches.py apply NAME      # apply fixes in work/tl/NAME.tsv (id<TAB>English) to script/*.json
+python -X utf8 tools/batches.py fix FILE [--dry]   # review fixes, id<TAB>English from any batch: check, then write
+                                                # script/*.json (--dry: check only; `apply NAME` = fix work/tl/NAME.tsv)
+python -X utf8 tools/batches.py chapters        # work/qa/story/chapters/*.txt for the story pass (docs/synopsis.md)
+python -X utf8 tools/batches.py lint            # the whole script (tools/lint.py)
 
 Input TSV: id<TAB>box<TAB>form<TAB>limit<TAB>jp   (jp line breaks shown as " / ")
 Output TSV: id<TAB>English  (dialogue is auto-wrapped by the build; write \\n only in ui text that needs a break)
@@ -117,6 +120,12 @@ def errors(row, en, m):
         out.append("stray '$' (only $cNN colour codes are allowed)")
     if ORDINAL.search(en):
         out.append('ordinal suffix after a number (rephrase)')
+    if '\t' in en or re.search(r'\\u[0-9a-fA-F]{4}', en):
+        out.append('escape sequence or tab in the English')
+    if re.search(r' {2,}', en) and not re.search('[ 　]{2,}', row['jp']):
+        out.append('run of spaces in the English')
+    if row['jp'].lstrip(' 　') != row['jp'] and en.lstrip(' ') == en:
+        out.append('leading blank of the JP lost')
     if gridfont.is_grid(row['id']):  # skill names drawn as pixel chunks (Descent grid, battle cards)
         return out + gridfont.errors(en, gridfont.style_of(row['id']))
     nlines, px = limit_of(row, m)
@@ -279,11 +288,13 @@ def merge(name):
     print(f'merge {name}: {n} entries written')
 
 
-def apply(name):
-    """Apply work/tl/<name>.tsv (id<TAB>English, any ids) to script/*.json after the usual checks.
+def fix(path, dry=False):
+    """Apply a TSV (id<TAB>English, any ids) to script/*.json after the usual checks; dry: check only.
     Holds work/tl/.apply.lock so parallel fixers don't overwrite each other's script files."""
     import os
     import time
+    name = path.name
+    TL.mkdir(parents=True, exist_ok=True)
     lock = TL / '.apply.lock'
     for _ in range(600):
         try:
@@ -294,14 +305,14 @@ def apply(name):
     else:
         sys.exit(f'apply {name}: {lock} held for 5 min; delete it if no apply is running')
     try:
-        _apply(name)
+        _fix(path, dry)
     finally:
         os.close(fd)
         lock.unlink()
 
 
-def _apply(name):
-    path = TL / f'{name}.tsv'
+def _fix(path, dry):
+    name = path.name
     fixes = dict(ln.split('\t', 1) for ln in path.read_text(encoding='utf-8-sig').split('\n') if '\t' in ln)
     script = text.load_script()
     m = load_meta()
@@ -322,13 +333,57 @@ def _apply(name):
     for e in errs:
         print(e)
     if errs:
-        sys.exit(f'apply {name}: refused, nothing written')
+        sys.exit(f'fix {name}: refused, nothing written')
+    if dry:
+        print(f'fix {name}: OK, {done} lines (--dry, nothing written)')
+        return
     for fid, rs in script.items():
         p = text.SCRIPT / f'{fid:05d}.json'
         new = json.dumps(rs, ensure_ascii=False, indent=1) + '\n'
         if p.read_text(encoding='utf-8') != new:
             p.write_text(new, encoding='utf-8', newline='\n')
-    print(f'apply {name}: {done} lines written')
+    print(f'fix {name}: {done} lines written')
+
+
+def story(synopsis):
+    """[(heading, [table ids])]: each `## heading` of the synopsis with a `tables: 3996-4036 4398` line."""
+    ids, out, heading = sorted(load_meta()), [], None
+    for ln in synopsis.read_text(encoding='utf-8').split('\n'):
+        if ln.startswith('## '):
+            heading = ln[3:].strip()
+        elif heading and ln.startswith('tables:'):
+            spans = [[int(x) for x in s.split('-')] for s in ln.split(':', 1)[1].split()]
+            out.append((heading, [i for s in spans for i in ids if s[0] <= i <= s[-1]]))
+    return out
+
+
+def chapters(synopsis=ROOT / 'docs' / 'synopsis.md', out=ROOT / 'work' / 'qa' / 'story' / 'chapters'):
+    """One file per story part for the story pass: `>> id | bubble side | JP` / EN. Exit 1 if a JP line is in none."""
+    out.mkdir(parents=True, exist_ok=True)
+    script, m = text.load_script(), load_meta()
+    spk = json.loads(SPEAKERS.read_text(encoding='utf-8')) if SPEAKERS.exists() else {}
+    placed, written = set(), set()
+    for n, (heading, fids) in enumerate(story(synopsis), 1):
+        path = out / f"{n:02d}_{re.sub(r'[^a-z0-9]+', '_', heading.lower()).strip('_')}.txt"
+        rows = []
+        for fid in fids:
+            rows.append(f"## table {fid} ({m[fid]['form']})")
+            for r in script[fid]:
+                if is_text(r['jp']):
+                    side = '/'.join(sorted({BOX.get(s[1], 'L') for s in spk.get(r['id'], [])}))
+                    rows.append(f">> {r['id']} | {side} | {r['jp'].replace(fit.NL, ' / ')}\n   {r['en']}")
+        total = sum(ln.startswith('>>') for ln in rows)
+        path.write_text('\n'.join(rows) + f'\n## END - {total} entries\n', encoding='utf-8', newline='\n')
+        placed |= set(fids)
+        written.add(path.name)
+        print(f'{path.name}: {total} entries')
+    lost = [f for f, rows in script.items() if f not in placed and any(is_text(r['jp']) for r in rows)]
+    stray = sorted(p.name for p in out.glob('*.txt') if p.name not in written)
+    if stray:
+        print(f'warning: old chapter files not written this run: {stray}')
+    if lost:
+        print(f'tables in no chapter (add them to {synopsis.name}): {lost}')
+    return 1 if lost or not written else 0
 
 
 def pairs(name):
@@ -342,6 +397,7 @@ def pairs(name):
             for c in rs[max(0, k - 2):k]:
                 lines.append(f"   {c['id']} | {c['jp']} / {c['en']}")
             lines.append(f">> {r['id']} | {r['jp']}\n   EN: {r['en']}")  # merged English, incl. later fixes
+    lines.append(f'## END - {len(out)} entries')  # tells a reviewer who reads in passes that nothing is left
     (TL / f'{name}.pairs.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
     print(f'pairs: {TL / (name + ".pairs.txt")}')
 
@@ -357,6 +413,13 @@ if __name__ == '__main__':
     elif cmd == 'merge':
         merge(sys.argv[2])
     elif cmd == 'apply':
-        apply(sys.argv[2])
+        fix(TL / f'{sys.argv[2]}.tsv')
+    elif cmd == 'fix':
+        fix(ROOT / sys.argv[2], '--dry' in sys.argv)
+    elif cmd == 'chapters':
+        sys.exit(chapters())
+    elif cmd == 'lint':
+        import lint
+        lint.main()
     elif cmd == 'pairs':
         pairs(sys.argv[2])
