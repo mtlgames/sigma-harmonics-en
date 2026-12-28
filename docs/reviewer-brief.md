@@ -6,7 +6,8 @@ judge translation quality.
 
 ## Inputs (paths in your dispatch)
 - Pairs file `work/tl/<batch>.pairs.txt`: every translated entry as `>> id | JP` then `EN: ...`, with the 2 previous
-  lines as context (`   id | JP / EN`). ` \n` in JP is a line break inside one box. Read ALL of it, in passes if large.
+  lines as context (`   id | JP / EN`). ` \n` in JP is a line break inside one box. Read ALL of it, in passes
+  (offset/limit, 300 lines at most: a whole-file read may come back cut), up to `## END - N entries`; state N.
 - `glossary.md` (rulings at the top), `docs/style-reference.md` (voices: Sigma, default Neon, Neon's costume
   voices, butler, Ouma, system text).
 

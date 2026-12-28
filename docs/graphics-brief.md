@@ -15,6 +15,8 @@ Don't edit tools/, script/, or any recipe file but your own. Don't build the ROM
 - `.venv/Scripts/python -X utf8 tools/scredit.py preview ID OUT.png` - your recipe applied and re-rendered from the
   written tiles, 2x. Open OUT.png with the Read tool and look at it every time. Write PNGs under
   `work/qa/gfx/` (create it).
+- Compare with the original: `python tools/skill.py sheet.py EN.png --compare JP.png --zoom 3 --out CMP.png`: every
+  letter readable, nothing left of the Japanese.
 - Recipe file: `font/screens_<group>.json` (your group name is in the dispatch). Format in the scredit docstring:
   `wipe` boxes, then `text` items. Coordinates are player view (the 2x PNG halved). A 32x24 screen is 192x256 in
   player view; other screen sizes rotate the same way (raw W x H -> player H x W).

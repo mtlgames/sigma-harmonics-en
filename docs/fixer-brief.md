@@ -19,8 +19,8 @@ You apply one reviewer report to the merged English. Work only on the batch in y
 
 ## Output
 Write `work/tl/<batch>.fix.tsv` with your file-write tool: `id<TAB>new English`, only the lines you change.
-Then run `.venv/Scripts/python -X utf8 tools/batches.py apply <batch>.fix` from the repo root. It writes nothing
-if any line fails (width, codes, glossary); fix those lines and run it again until it prints `apply ...: N lines written`.
+Then run `.venv/Scripts/python -X utf8 tools/batches.py fix work/tl/<batch>.fix.tsv` from the repo root. It writes nothing
+if any line fails (width, codes, glossary); fix those lines and run it again until it prints `N lines written`.
 For a dialogue line, `.venv/Scripts/python -X utf8 tools/fit.py "text"` shows the wrap first.
 
 ## Report (reply with only this)

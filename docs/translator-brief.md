@@ -6,7 +6,7 @@ Card Wielder, travel through the Rift of Time to the Kurogami Mansion, where a c
 Sigma gathers Echoes (clues) and solves each case with Super Reasoning ("Q.E.D."), then they fight the Ouma.
 Work only on the batch named in your dispatch. Do all translation yourself; do not dispatch subagents.
 
-## Read first
+## Read first (files over ~4 KB in parts, with offset/limit: a whole read may come back cut)
 1. `docs/style-reference.md` - character voices and approved example lines. Match this voice.
 2. `build/terms_<batch>.txt` - binding glossary rows for this batch (`glossary.md` has the full table and rulings).
 
@@ -46,6 +46,8 @@ in its own voice; never merge them.
   ！？ -> ?!, ～ -> ~. Full-width digits -> ASCII. "Ｑ．Ｅ．Ｄ．" -> "Q.E.D."
 - Echo-get lines: `【X】 / の刻音を手に入れた！` -> `Obtained the Echo [X]!`. Glossary-add lines:
   `$c01【用語集】に / 項目が追加された$c00` -> `$c01A new entry was added to the [Glossary].$c00`.
+- Keep the speaker audible: JP register markers (old men's じゃ/のう/わし, rough ぜ/ねぇ/っス, feminine かしら/わよ,
+  drawn-out ～ぅ) become English devices, not neutral prose. A line any speaker could have said is a mistake.
 - No ordinal suffix glued to a number ("1th"): write "No. 1", "the first", etc.
 - Sound effects / stammers: "Wh-what?", "Ngh!", "Kyaaa!".
 

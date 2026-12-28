@@ -49,7 +49,7 @@ capital font; the "Hidden Movement III" Notebook button is not verified on scree
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/sigma-harmonics-en
+git clone https://github.com/mtlgames/sigma-harmonics-en
 cd sigma-harmonics-en
 python -m venv .venv && .venv/Scripts/activate        # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
@@ -59,13 +59,13 @@ python -X utf8 tools/build.py                          # -> build/sigma_en.nds (
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
-To package an xdelta patch like the released one (needs `xdelta3` on PATH):
+To package a release (needs `xdelta3` and the translate-retro-game skill; it runs every check and QA gate first):
 
 ```sh
-python -X utf8 tools/release.py 1.0                    # -> release/Sigma_Harmonics_EN_v1.0.zip
+python -X utf8 tools/release.py --version 1.0                    # -> release/Sigma_Harmonics_EN_v1.0.zip
 ```
 
-The build is deterministic: the same sources and ROM give the same patch.
+The build is deterministic: the same sources, ROM and `requirements.txt` versions give the same patch.
 
 ## Contributing
 
