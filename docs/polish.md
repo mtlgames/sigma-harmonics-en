@@ -12,6 +12,7 @@ it is applied or turned down; `tools/release.py` stops while one is open. Apply 
 - [ ] 04406:0061 `This isn't just a case of someone the $c02Ouma$c00 left $c02stung by evil$c00.`
 - [ ] 06813:0012 `Shizuma's invite`; 06813:0013 `Key to Yoshiko`; 06813:0030 `Obaba: split self?`; 06813:0098 `F-i-n-i-s-h-e-d.`
 - [ ] 04390:0327, 0329-0341: hint numbers "Hint II-1" beside "Hint 3-1"; use one form
+- [ ] 04238 "transmitter's" breaks as "transmitt-er's" in the bubble; should be "transmit-ter's"
 
 Owner's choice (names used in several tables):
 
