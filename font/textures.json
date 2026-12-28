@@ -238,27 +238,27 @@
    ]
   },
   "song_eq": {
-   "text": "Song\nequipped",
+   "text": "Song\nin use",
    "box": [
     0,
-    78,
-    47,
+    80,
+    40,
     103
    ],
    "clear": true,
-   "align": "left",
+   "align": "center",
    "size": 8
   },
   "god_eq": {
-   "text": "God\nequipped",
+   "text": "God\nin use",
    "box": [
     0,
     103,
-    47,
+    40,
     128
    ],
    "clear": true,
-   "align": "left",
+   "align": "center",
    "size": 8
   }
  },
