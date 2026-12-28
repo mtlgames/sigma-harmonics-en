@@ -1,6 +1,6 @@
 # Walkthrough: Prelude and Movement I
 
-[Back to the contents](../index.md) · [Basics](../basics.md) · [Super Reasoning](../reasoning.md)
+[Back to the contents](../index.md) · [Basics](../basics.md) · [Hints and answers](../reasoning/movement-1.md)
 
 This page starts at **New Game** and ends when the first real case is solved and ranked. The Prelude is a guided
 introduction, so it is short. Clue names are folded away, because some of them give away what happens.
@@ -14,7 +14,7 @@ The Prelude runs in a straight line. There is only one way forward in each place
    hurt. See [Battles](../basics.md#battles).
 3. The mansion. Walk up the steps to the front door and go in.
 4. **Great Clock Chamber.** After the scene, open **Menu**, choose **Sound Search** and touch the strange light.
-5. First Super Reasoning. The game walks you through it. Need help? See [the Prelude board](../reasoning.md#prelude).
+5. First Super Reasoning. The game walks you through it. Need help? See [the Prelude board](../reasoning/movement-1.md#prelude).
 
 You get five Echoes, all of them on the way.
 
@@ -155,7 +155,7 @@ Every random battle we met was against small butterfly Ouma. They hit for 5 to 7
 ### Solve the case
 
 Save, then choose **Super Reasoning** and **Begin Super Reasoning**. Hints and the answer are on the
-[Super Reasoning page](../reasoning.md#movement-i).
+[hints and answers page](../reasoning/movement-1.md#movement-i).
 
 ### The boss
 
