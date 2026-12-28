@@ -20,6 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import fit  # noqa: E402
+import echofont  # noqa: E402
 import gridfont  # noqa: E402
 import latin  # noqa: E402
 import nftr  # noqa: E402
@@ -102,7 +103,8 @@ MEASURED = {
                         # whole-pixel metric reads "Kurogami Mansion Stop" as 129 px, in game it ends well short (2026-10)
     '04695:003': 54,    # save/load card chapter, before the fixed hour column
     '04703:003': 54,
-    '04700': 113,       # save/load card location line, to the card border (narrow font: ~0.82 px per lint px)
+    '06813': 112,       # Notebook event button: 122 px wide, text starts at 6
+    '04700': 113,      # save/load card location line, to the card border (narrow font: ~0.82 px per lint px)
     '04708': 113,
 }
 TERM_EXEMPT = ('04695:003', '04703:003')  # save card chapter: numerals only (I, Hidden III), no room for "Movement"
@@ -128,6 +130,8 @@ def errors(row, en, m):
         out.append('leading blank of the JP lost')
     if gridfont.is_grid(row['id']):  # skill names drawn as pixel chunks (Descent grid, battle cards)
         return out + gridfont.errors(en, gridfont.style_of(row['id']))
+    if en and echofont.is_name({**row, 'en': en}):  # Echo names: long ones are packed
+        return out + echofont.errors(en)
     nlines, px = limit_of(row, m)
     if m['form'] == 'dlg':
         try:
@@ -135,7 +139,7 @@ def errors(row, en, m):
         except ValueError as e:
             out.append(f'too long for the box: {e}')
     else:
-        ui = m['font'] != 4387
+        ui = m['font'] != 4387 or row['id'].startswith('06813')  # the Notebook draws its events in the small font
         lines = en.split(fit.NL)
         if len(lines) > nlines:
             out.append(f'{len(lines)} lines, max {nlines}')

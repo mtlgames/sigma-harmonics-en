@@ -15,6 +15,7 @@ import batches  # noqa: E402
 import check_rom  # noqa: E402
 import dlgfont  # noqa: E402
 import fit  # noqa: E402
+import echofont  # noqa: E402
 import gridfont  # noqa: E402
 import latin  # noqa: E402
 import nftr  # noqa: E402
@@ -100,6 +101,7 @@ def main(argv):
     else:
         meta = batches.load_meta()
         export(script, meta)
+        echo = echofont.Plan([r['en'] for r in script[4390] if r['en'] and echofont.is_name(r)])
         dlg = []
         for fid, rows in script.items():
             for r in rows:
@@ -107,7 +109,8 @@ def main(argv):
                     r['en'] = fit.fit_dialogue(r['en'])
                     dlg.append(r)
                 elif r['en'] and not gridfont.is_grid(r['id']):  # grid names: see gridfont, encoded below
-                    r['en'] = to_fullwidth(r['en'])
+                    long = echofont.is_name(r) and echofont.chunked(r['en'])
+                    r['en'] = echo.encode(r['en']) if long else to_fullwidth(r['en'])
         keep = {ch for rows in script.values() for r in rows if not r['en'] for ch in r['jp']}  # still Japanese
         taken, grids = set(nftr.codes(c.get(byid[gridfont.FONT]))), {}
         for style in sorted(set(gridfont.STYLES.values())):  # chunk codes of every style share the font's free range
@@ -134,6 +137,9 @@ def main(argv):
         for k, style in enumerate(grids):
             new = grids[style].font(new, recell=k == 0)  # the cell grows once
         rep[gridfont.FONT] = (new, len(new))
+        for fid in echofont.FONTS:
+            new = echo.font(rep[fid][0])
+            rep[fid] = (new, len(new))
     for tid, recipe in texedit.recipes().items():  # English UI textures (font/textures.json)
         _, new = texedit.apply(tid, recipe, c.get(byid[int(tid)]))
         rep[int(tid)] = (new, len(new))

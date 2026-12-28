@@ -77,7 +77,7 @@
  {
   "id": "06813:0015",
   "jp": "密室で死んだ静馬",
-  "en": "Shizuma dies, locked in"
+  "en": "Shizuma, locked room"
  },
  {
   "id": "06813:0016",
@@ -97,7 +97,7 @@
  {
   "id": "06813:0019",
   "jp": "大婆様、再び毒殺？",
-  "en": "Obaba-sama re-poisoned?"
+  "en": "Obaba-sama, again?"
  },
  {
   "id": "06813:0020",
@@ -212,12 +212,12 @@
  {
   "id": "06813:0042",
   "jp": "大逢魔を倒す２人",
-  "en": "Two defeat Great Ouma"
+  "en": "Great Ouma defeated"
  },
  {
   "id": "06813:0043",
   "jp": "清浄の庭のゆうとねね",
-  "en": "Yuu, Nene, Purity Garden"
+  "en": "Garden: Yuu & Nene"
  },
  {
   "id": "06813:0044",
@@ -317,7 +317,7 @@
  {
   "id": "06813:0063",
   "jp": "密室で殺された佳子",
-  "en": "Yoshiko killed, locked in"
+  "en": "Yoshiko, locked room"
  },
  {
   "id": "06813:0064",
@@ -397,7 +397,7 @@
  {
   "id": "06813:0079",
   "jp": "密室で死んでいた執事",
-  "en": "Butler dead, locked room"
+  "en": "Butler, locked room"
  },
  {
   "id": "06813:0080",
@@ -412,7 +412,7 @@
  {
   "id": "06813:0082",
   "jp": "麟、忘れ物をする",
-  "en": "Rin forgets something"
+  "en": "What Rin forgot"
  },
  {
   "id": "06813:0083",
