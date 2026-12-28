@@ -47,7 +47,7 @@
  {
   "id": "04354:0009",
   "jp": "大逢魔は\\n$c02１３時$c00の【梅の部屋】\\nにいるはずだ",
-  "en": "The Great Ouma should be in the [Plum Room] at $c0213:00$c00."
+  "en": "The Great Ouma should be in [Ume's Room] at $c0213:00$c00."
  },
  {
   "id": "04354:0010",
@@ -347,7 +347,7 @@
  {
   "id": "04354:0069",
   "jp": "よっちゃん、ご頭首の\\n部屋でりんりんと……？",
-  "en": "Yocchan, in the honorable Head's room, Rin-Rin was...?"
+  "en": "Yocchan, in the honorable Head's room, with Rin-Rin...?"
  },
  {
   "id": "04354:0070",
@@ -537,7 +537,7 @@
  {
   "id": "04354:0107",
   "jp": "でもって、$c02死$c00んだ後も\\n持っとれー、って、\\n竹が言ってなかったっけ？",
-  "en": "And even after she $c02died$c00, didn't Take tell her to \"hang onto it\"?"
+  "en": "And even after she $c02died$c00, didn't Take tell her to \"keep holding on to it\"?"
  },
  {
   "id": "04354:0108",

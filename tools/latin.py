@@ -144,8 +144,9 @@ def pack(rows, bpp, size):
     return bytes(int(bits[i:i + 8], 2) for i in range(0, len(bits), 8)).ljust(size, b'\0')[:size]
 
 
-def glyphs(x, condensed=False):
-    """{code: (bitmap, left, width, advance)} for the full ASCII set in this font's format."""
+def glyphs(x, condensed=False, tight=False):
+    """{code: (bitmap, left, width, advance)} for the full ASCII set in this font's format.
+    tight: 1 px between letters on screens whose renderer adds that pixel itself."""
     p = params(x)
     rotated = p['flags'] in (2, 6)
     wu, hu = (p['h'], p['w']) if rotated else (p['w'], p['h'])
@@ -161,7 +162,7 @@ def glyphs(x, condensed=False):
             stored = orient(rows, p['flags'], p['w'], p['h'])
             inked = [x for r in stored for x, v in enumerate(r) if v]
             width = max(inked) + 1 if inked else 0
-            adv += 1
+            adv += -(ch == ' ') if tight else 1
         out[ord(ch)] = (pack(stored, p['bpp'], p['size']), 0, width, adv)
         out[fullwidth(ch)] = out[ord(ch)]
     return out
@@ -186,10 +187,10 @@ def set_glyph(x, idx, bitmap, widths):
 KEEP = range(0x30, 0x3b)  # the game's own ASCII digits and ':' (play time, counters): drawn into tight canvases
 
 
-def add_ascii(x, condensed=False):
+def add_ascii(x, condensed=False, tight=False):
     """Font bytes with every ASCII glyph present and drawn in our Latin style (native digits and ':' kept)."""
     have = nftr.codes(x)
-    gl = glyphs(x, condensed)
+    gl = glyphs(x, condensed, tight)
     keep = () if params(x)['flags'] == 3 else KEEP  # the dialogue font's direction changes, so it takes ours
     new = {}
     for code, g in gl.items():

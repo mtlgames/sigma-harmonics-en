@@ -2,7 +2,7 @@
  {
   "id": "04084:0000",
   "jp": "ギィーと\\n棚を開ける音",
-  "en": "Creak -- the sound of a cabinet opening"
+  "en": "Creak -- the sound of a cupboard opening"
  },
  {
   "id": "04084:0001",
@@ -12,12 +12,12 @@
  {
   "id": "04084:0002",
   "jp": "バタンと\\n棚を閉める音\\n（少し変な音）",
-  "en": "Slam -- the sound of a cabinet closing (a slightly odd sound)"
+  "en": "Slam -- the sound of a cupboard closing (a slightly odd sound)"
  },
  {
   "id": "04084:0003",
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "04084:0004",
@@ -27,12 +27,12 @@
  {
   "id": "04084:0005",
   "jp": "また、ギィーと\\n棚を開ける音",
-  "en": "Creak -- the cabinet opens again"
+  "en": "Creak -- the cupboard opens again"
  },
  {
   "id": "04084:0006",
   "jp": "バタンと\\n棚を閉める音",
-  "en": "Slam -- the cabinet closes"
+  "en": "Slam -- the cupboard closes"
  },
  {
   "id": "04084:0007",

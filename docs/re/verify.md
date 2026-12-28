@@ -5,8 +5,8 @@ Checked 2026-10-11 with an end-game save (Death Movement, 1F Great Clock Chamber
   edge. Lint cap in batches.MEASURED.
 - Save/load card chapter 04695/04703 rows 30-38: ~46 px before the fixed hour column, so numerals only (I, Hidden III,
   Death). Play time font 04696/04704 keeps its own digits (latin.KEEP). Location line = 04700 (save) / 04708 (load),
-  ~92 px to the card frame (lint cap 113); 黒上の館ホーム is "Kurogami Mansion" there, "Kurogami Mansion Stop" on
-  the field label.
+  ~92 px to the card frame (lint cap 113); 黒上の館ホーム is "Kurogami Mansion" there and, since v1.0, on
+  the field label too.
 - Echo list 04390 and event list 06813 (Notebook): fine.
 - Descent screen skill grid: DONE (tools/gridfont.py). The grid reads table 05609 rows 152-223 (not 04985 or 04726)
   and draws with font 05611 (9x9 1bpp, flags 2; the header uses 04725). Descriptor table 0x20c3b58 (0x1c bytes each:
@@ -24,13 +24,20 @@ Checked 2026-10-11 with an end-game save (Death Movement, 1F Great Clock Chamber
   name that does not fit one line of PLAIN text (plain text spaces glyphs by advance + 1, wider than the strips) as two
   lines of 3x5 caps in rows 0-4 / 6-10, which fits both screens. Names are drawn ONCE at battle start, and a savestate
   holds the CPK table of the ROM it was made with, so a state goes stale (hang on the loading screen) after ANY rebuild
-  that changes file sizes: make the battle state with the current build. IN-GAME BATTLE CHECK STILL OPEN
-  (Descent verified; battle only as mockup work/qa/bt1/mock.png). 06365 untouched.
+  that changes file sizes: make the battle state with the current build. Checked in battles 1 and 119 (2026-12-28).
 - Sprites (tools/sprite.py, font/sprites.json): field hour badge 06421, Notebook 06822 buttons, battle labels
   05714/05717/05735 done. Left as is: Shiki card art (zodiac kanji), battle icons 曲/技/神 (05720/05729/05738, which
   already carry -Battle Music- / -Card Skill- / -Job Change-).
 
-Not seen yet:
-- UI tables guessed to use the main font (meta: own font cannot draw their text): 4985 5609 6365 in battle.
-- Term list readings (04388/04741): English term repeated in the reading row; check how the glossary list shows them.
-- Glossary term list 04741 (9px font, 110 px JP budget) and skill list 04726 (190 px): provisional 150/210 px.
+Added 2026-12-28 (v1.0 QA):
+- Text manager: pointer at 0x2047354 (= 0x2162638). Slot k: header pointer at +4k, data base at +0x1c+16k; row r =
+  (offset, length) at header+8r. Slot 0 always holds 05609, 1 = 04390, 3 = 06413; 2, 4 and 5 hold the open screen's
+  tables. Changing a row's (offset, length) in RAM and redrawing shows any row of a loaded table on its real screen.
+- Echo names 118 px, Glossary terms 112 px, Echo descriptions 172 px x 3 lines (tools/echofont.py). The Notebook and
+  Super Reasoning fonts (04391, 04392) are built without the extra pixel between letters.
+- Battle bar (05609 rows outside the grid): 192 px, text starts at 3: 188 px.
+- Great Clock, time change: Sound Search on the clock (player view 80,60 in the 1F Great Clock Chamber). The hour's
+  suffix is in 06522, drawn with palette 06520 and layout 06523.
+- Losing battle 119 goes to the load screen; losing battle 1 returns to the field.
+- 04388, 04726, 04985 and 06365 never load on any screen reached, and their ids are not in the arm9: leftovers.
+  Their text repeats 05609 and the menu tables, except 110 rows of 06365.

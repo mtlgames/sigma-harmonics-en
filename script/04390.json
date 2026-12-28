@@ -412,7 +412,7 @@
  {
   "id": "04390:0082",
   "jp": "《静馬は居間に》\\n静馬は食事の前から居間にいた",
-  "en": "<Shizuma in the Living Room>\\nHe was there since before the meal."
+  "en": "<Shizuma in the Living Room>\\nShizuma was there before the meal."
  },
  {
   "id": "04390:0083",
@@ -477,7 +477,7 @@
  {
   "id": "04390:0095",
   "jp": "娯楽室には鍵が",
-  "en": "The Game Room Has a Lock..."
+  "en": "The Game Room Was Locked..."
  },
  {
   "id": "04390:0096",
@@ -677,12 +677,12 @@
  {
   "id": "04390:0135",
   "jp": "２階から下りていない",
-  "en": "Never Came Down from the Second Floor"
+  "en": "Never Came Downstairs"
  },
  {
   "id": "04390:0136",
   "jp": "《２階から下りていない》\\nねねのつぶやき\\nユリ子は２階から下りてきていない",
-  "en": "<Never Came Down from the Second Floor>\\nNene's murmur: Yuriko never\\ncame down from the second floor."
+  "en": "<Never Came Downstairs>\\nNene's murmur: Yuriko never\\ncame down from the second floor."
  },
  {
   "id": "04390:0137",
@@ -877,12 +877,12 @@
  {
   "id": "04390:0175",
   "jp": "静馬の死亡",
-  "en": "Shizuma's Death"
+  "en": "Shizuma Dies"
  },
  {
   "id": "04390:0176",
   "jp": "《静馬の死亡》\\n静馬は銃で撃たれて死亡した",
-  "en": "<Shizuma's Death>\\nShizuma was shot dead."
+  "en": "<Shizuma Dies>\\nShizuma was shot dead."
  },
  {
   "id": "04390:0177",
@@ -907,12 +907,12 @@
  {
   "id": "04390:0181",
   "jp": "執事の部屋には鍵が…",
-  "en": "Lock on the Butler's Room..."
+  "en": "Butler's Room Locked..."
  },
  {
   "id": "04390:0182",
   "jp": "《執事の部屋には鍵が…》\\n執事の部屋の扉は\\n鍵が閉まっていた",
-  "en": "<Lock on the Butler's Room...>\\nThe door of the butler's\\nroom was locked."
+  "en": "<Butler's Room Locked...>\\nThe door of the butler's\\nroom was locked."
  },
  {
   "id": "04390:0183",
@@ -967,12 +967,12 @@
  {
   "id": "04390:0193",
   "jp": "執事と佳子の会話",
-  "en": "The Butler and Yoshiko's Conversation"
+  "en": "Butler and Yoshiko's Conversation"
  },
  {
   "id": "04390:0194",
   "jp": "《執事と佳子の会話》\\n佳子は静馬が殺されたのを\\n恐れていた",
-  "en": "<The Butler and Yoshiko's\\nConversation>\\nYoshiko feared Shizuma had been killed."
+  "en": "<Butler and Yoshiko's\\nConversation>\\nYoshiko feared Shizuma had been killed."
  },
  {
   "id": "04390:0195",
@@ -1012,7 +1012,7 @@
  {
   "id": "04390:0202",
   "jp": "《ユリ子は銃声後に死亡》\\nユリ子が死亡したのは、\\n銃声が聞こえた時間より後",
-  "en": "<Yuriko Died After the Gunshot>\\nYuriko died later than\\nthe gunshot was heard."
+  "en": "<Yuriko Died After the Gunshot>\\nYuriko died after\\nthe gunshot was heard."
  },
  {
   "id": "04390:0203",
@@ -1142,7 +1142,7 @@
  {
   "id": "04390:0228",
   "jp": "《竹の作った漢方薬》\\n原料の草は１日水を\\nやらないだけで枯れてしまうらしい",
-  "en": "<Herbal Medicine Made by Take>\\nThe herb it's made from apparently\\nwithers after just one day without water."
+  "en": "<Herbal Medicine Made by Take>\\nThe herb in it apparently withers\\nafter just one day without water."
  },
  {
   "id": "04390:0229",
@@ -1167,12 +1167,12 @@
  {
   "id": "04390:0233",
   "jp": "清浄の庭のゆうとねね",
-  "en": "Yuu and Nene in the Garden of Purity"
+  "en": "Yuu & Nene in the Garden of Purity"
  },
  {
   "id": "04390:0234",
   "jp": "《清浄の庭のゆうとねね》\\n清浄の庭で小さな虫を観察するゆう\\nねねとゆうは姉弟のようだ",
-  "en": "<Yuu and Nene in the Garden of Purity>\\nYuu watching tiny bugs in the garden.\\nNene and Yuu seem like siblings."
+  "en": "<Yuu & Nene in the Garden of Purity>\\nYuu watching tiny bugs in the garden.\\nNene and Yuu seem like siblings."
  },
  {
   "id": "04390:0235",
@@ -1457,12 +1457,12 @@
  {
   "id": "04390:0291",
   "jp": "ユリ子の発見",
-  "en": "Yuriko Finds the Body"
+  "en": "Yuriko's Discovery"
  },
  {
   "id": "04390:0292",
   "jp": "《ユリ子の発見》\\nユリ子は執事の部屋で\\n何かをみつけた",
-  "en": "<Yuriko Finds the Body>\\nYuriko found something\\nin the butler's room."
+  "en": "<Yuriko's Discovery>\\nYuriko found something\\nin the butler's room."
  },
  {
   "id": "04390:0293",
@@ -1637,7 +1637,7 @@
  {
   "id": "04390:0327",
   "jp": "ヒント２章１",
-  "en": "Hint II-1"
+  "en": "Hint 2-1"
  },
  {
   "id": "04390:0328",
@@ -1647,7 +1647,7 @@
  {
   "id": "04390:0329",
   "jp": "ヒント２章２",
-  "en": "Hint II-2"
+  "en": "Hint 2-2"
  },
  {
   "id": "04390:0330",
@@ -1657,7 +1657,7 @@
  {
   "id": "04390:0331",
   "jp": "ヒント２章３",
-  "en": "Hint II-3"
+  "en": "Hint 2-3"
  },
  {
   "id": "04390:0332",
@@ -1667,7 +1667,7 @@
  {
   "id": "04390:0333",
   "jp": "ヒント２章４",
-  "en": "Hint II-4"
+  "en": "Hint 2-4"
  },
  {
   "id": "04390:0334",
@@ -1677,7 +1677,7 @@
  {
   "id": "04390:0335",
   "jp": "ヒント２章５",
-  "en": "Hint II-5"
+  "en": "Hint 2-5"
  },
  {
   "id": "04390:0336",
@@ -1687,7 +1687,7 @@
  {
   "id": "04390:0337",
   "jp": "ヒント２章６",
-  "en": "Hint II-6"
+  "en": "Hint 2-6"
  },
  {
   "id": "04390:0338",
@@ -1697,7 +1697,7 @@
  {
   "id": "04390:0339",
   "jp": "ヒント２章７",
-  "en": "Hint II-7"
+  "en": "Hint 2-7"
  },
  {
   "id": "04390:0340",
@@ -1707,7 +1707,7 @@
  {
   "id": "04390:0341",
   "jp": "ヒント２章８",
-  "en": "Hint II-8"
+  "en": "Hint 2-8"
  },
  {
   "id": "04390:0342",
@@ -1922,7 +1922,7 @@
  {
   "id": "04390:0384",
   "jp": "《式を飛ばすねね》\\n静馬に頼まれ、連絡用の\\n式を飛ばすねね",
-  "en": "<Nene Sends a Shikigami>"
+  "en": "<Nene Sends a Shikigami>\\nAsked by Shizuma, Nene sends\\noff a shikigami as a message."
  },
  {
   "id": "04390:0385",
@@ -1952,7 +1952,7 @@
  {
   "id": "04390:0390",
   "jp": "《麟がみつけた母…》\\n娯楽室の隅で麟は、\\n惨殺された母親を発見した…",
-  "en": "<Mother Found by Rin...>\\nIn a corner of the game room,\\nRin found the mother brutally slain..."
+  "en": "<Mother Found by Rin...>\\nIn a corner of the game room,\\nRin found his mother brutally slain..."
  },
  {
   "id": "04390:0391",
@@ -2052,7 +2052,7 @@
  {
   "id": "04390:0410",
   "jp": "(2) 大婆死亡時の３人のアリバイ\\n死んでいる人物がいれば\\nその死がアリバイとなる……",
-  "en": "(2) The three's alibis at Obaba's death\\nIf someone is already dead,\\nthat death becomes an alibi..."
+  "en": "(2) Alibis of the three at Obaba's death\\nIf someone is already dead,\\nthat death becomes an alibi..."
  },
  {
   "id": "04390:0411",
@@ -2092,7 +2092,7 @@
  {
   "id": "04390:0418",
   "jp": "《歴史変革の条件の１つ》\\n黒上崩壊に繋がる\\n結界師「姫籠ユリ子」の執拗な死",
-  "en": "<One Condition for Changing History>\\nThe repeated death of barrier master\\n\"Yuriko Himekago\", which ruins the Kurogami."
+  "en": "<One Condition for Changing History>\\nThe repeated death of barrier master\\n\"Yuriko Himekago\", ruining the Kurogami."
  },
  {
   "id": "04390:0419",
@@ -2127,7 +2127,7 @@
  {
   "id": "04390:0425",
   "jp": "ここは黒上の家",
-  "en": "This Is the Kurogami Home"
+  "en": "This Is the Kurogami Mansion"
  },
  {
   "id": "04390:0426",
@@ -2872,7 +2872,7 @@
  {
   "id": "04390:0574",
   "jp": "静馬殺害の最大の謎",
-  "en": "Shizuma's murder: the biggest mystery"
+  "en": "Shizuma's murder: biggest mystery"
  },
  {
   "id": "04390:0575",

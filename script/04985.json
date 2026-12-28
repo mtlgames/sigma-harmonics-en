@@ -592,7 +592,7 @@
  {
   "id": "04985:0118",
   "jp": "前方の敵１体にダメージと確率でストップ",
-  "en": "Damages one front foe; may Stop it"
+  "en": "Damages a front foe; may Stop it"
  },
  {
   "id": "04985:0119",
@@ -632,7 +632,7 @@
  {
   "id": "04985:0126",
   "jp": "闇を切る騎士",
-  "en": "Dark-Cleaving Knight"
+  "en": "Cleaving Knight"
  },
  {
   "id": "04985:0127",
@@ -647,12 +647,12 @@
  {
   "id": "04985:0129",
   "jp": "歴史を導く剣匠",
-  "en": "History-Guiding Swordmaster"
+  "en": "Swordmaster"
  },
  {
   "id": "04985:0130",
   "jp": "冒険する狙撃手",
-  "en": "Adventuring Sniper"
+  "en": "Adventure Sniper"
  },
  {
   "id": "04985:0131",
@@ -662,17 +662,17 @@
  {
   "id": "04985:0132",
   "jp": "神聖機関銃少女",
-  "en": "Holy Machine-Gun Girl"
+  "en": "Machine-Gun Girl"
  },
  {
   "id": "04985:0133",
   "jp": "真実に挑む銃手",
-  "en": "Truth-Challenging Gunner"
+  "en": "Truth Gunner"
  },
  {
   "id": "04985:0134",
   "jp": "時空の札使い",
-  "en": "Card Wielder of Space-Time"
+  "en": "Card Wielder"
  },
  {
   "id": "04985:0135",
@@ -682,7 +682,7 @@
  {
   "id": "04985:0136",
   "jp": "麗しの魔法娘々",
-  "en": "Lovely Magical Nyan-Nyan"
+  "en": "Magical Nyan-Nyan"
  },
  {
   "id": "04985:0137",
@@ -697,62 +697,62 @@
  {
   "id": "04985:0139",
   "jp": "「闇を切る騎士」に変身する",
-  "en": "Become \"Dark-Cleaving Knight\""
+  "en": "Job: Dark-Cleaving Knight"
  },
  {
   "id": "04985:0140",
   "jp": "「闇を切る騎士」に変身する",
-  "en": "Become \"Dark-Cleaving Knight\""
+  "en": "Job: Dark-Cleaving Knight"
  },
  {
   "id": "04985:0141",
   "jp": "「天然少女剣士」に変身する",
-  "en": "Become \"Airhead Swordgirl\""
+  "en": "Job: Airhead Swordgirl"
  },
  {
   "id": "04985:0142",
   "jp": "「歴史を導く剣匠」に変身する",
-  "en": "Become \"History-Guiding Swordmaster\""
+  "en": "Job: History-Guiding Swordmaster"
  },
  {
   "id": "04985:0143",
   "jp": "「冒険する狙撃手」に変身する",
-  "en": "Become \"Adventuring Sniper\""
+  "en": "Job: Adventuring Sniper"
  },
  {
   "id": "04985:0144",
   "jp": "「冒険する狙撃手」に変身する",
-  "en": "Become \"Adventuring Sniper\""
+  "en": "Job: Adventuring Sniper"
  },
  {
   "id": "04985:0145",
   "jp": "「神聖機関銃少女」に変身する",
-  "en": "Become \"Holy Machine-Gun Girl\""
+  "en": "Job: Holy Machine-Gun Girl"
  },
  {
   "id": "04985:0146",
   "jp": "「真実に挑む銃手」に変身する",
-  "en": "Become \"Truth-Challenging Gunner\""
+  "en": "Job: Truth-Challenging Gunner"
  },
  {
   "id": "04985:0147",
   "jp": "「時空の札使い」に変身する",
-  "en": "Become \"Card Wielder of Space-Time\""
+  "en": "Job: Card Wielder of Space-Time"
  },
  {
   "id": "04985:0148",
   "jp": "「時空の札使い」に変身する",
-  "en": "Become \"Card Wielder of Space-Time\""
+  "en": "Job: Card Wielder of Space-Time"
  },
  {
   "id": "04985:0149",
   "jp": "「麗しの魔法娘々」に変身する",
-  "en": "Become \"Lovely Magical Nyan-Nyan\""
+  "en": "Job: Lovely Magical Nyan-Nyan"
  },
  {
   "id": "04985:0150",
   "jp": "「偉大なりし術者」に変身する",
-  "en": "Become \"Grand Sorcerer\""
+  "en": "Job: Grand Sorcerer"
  },
  {
   "id": "04985:0151",

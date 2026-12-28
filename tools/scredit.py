@@ -2,7 +2,9 @@
 
 The game is held sideways: the player sees the raw screen rotated 90 deg counter-clockwise, so recipes use
 player-view coordinates (192x256). Steps: render the screen, rotate to player view, wipe boxes (each row filled
-with its most common dark colour, which keeps vertical gradients), draw labels with texedit.label, rotate back,
+with its most common dark colour, which keeps vertical gradients) or inpaint them ([x0, y0, x1, y1, min_brightness]:
+only pixels that bright, 0 = all, filled from their surroundings: for text over a picture), draw labels with
+texedit.label, rotate back,
 then requantise only the changed pixels to each cell's own palette and write them into its tile.
 4bpp screens: each 8x8 cell shows one 16-colour sub-palette; a changed cell switches to whichever sub-palette fits
 its new pixels best, so prefer colours the image already uses somewhere (a wrong colour shows as a hue shift).
@@ -29,6 +31,11 @@ import texedit  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def files(sid, recipe):
+    """Ids of the tiles, palette and screen; a recipe names them under "files" when they don't follow each other."""
+    return recipe.get('files') or [int(sid) + k for k in range(3)]
+
+
 def recipes():
     """All recipes from font/screens*.json (one file per group of screens)."""
     out = {}
@@ -44,8 +51,35 @@ def player_view(g, p, s):
     return gfx.render(tiles, gfx.nclr(p), bpp, screen=gfx.nscr(s)).rotate(90, expand=True)
 
 
+def inpaint(im, box, bright):
+    """Fill the pixels of box that have a channel >= bright, and those touching them, from the pixels around them."""
+    px, (w, h), (x0, y0, x1, y1) = im.load(), im.size, box
+    near = [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
+    hit = {(x, y) for x in range(x0, x1) for y in range(y0, y1) if max(px[x, y][:3]) >= bright}
+    hole = hit | {(x + dx, y + dy) for x, y in hit for dx, dy in near if x0 <= x + dx < x1 and y0 <= y + dy < y1}
+    val = {}
+
+    def mean(x, y, skip):
+        ns = [val.get(n) or px[n] for dx, dy in near
+              if 0 <= (n := (x + dx, y + dy))[0] < w and 0 <= n[1] < h and n not in skip]
+        return tuple(sum(c[i] for c in ns) / len(ns) for i in range(3)) if ns else None
+
+    left = set(hole)
+    while left:  # from the rim inwards
+        ring = {q: v for q in left if (v := mean(*q, left))}
+        assert ring, 'nothing around the box to fill from'
+        val.update(ring)
+        left -= set(ring)
+    for _ in range(30):  # then even out the seams
+        val = {q: mean(*q, ()) for q in val}
+    for q, c in val.items():
+        px[q] = (*(round(v) for v in c), 255)
+
+
 def edit(im, recipe):
     im = im.convert('RGBA')
+    for *box, bright in recipe.get('inpaint', []):
+        inpaint(im, box, bright)
     for box in recipe.get('wipe', []):
         texedit.wipe(im, tuple(box), border=0, mode='row')
     for spec in recipe.get('text', []):
@@ -79,7 +113,7 @@ def encode(g, p, s, new_raw):
 
     for k, e in enumerate(ents):
         t, hf, vf, pi = e & 0x3FF, e >> 10 & 1, e >> 11 & 1, e >> 12
-        base, n = (pi * 16, 16) if bpp == 4 else (0, len(pal))
+        base, n = (pi * 16, 16) if bpp == 4 else (0, min(256, len(pal)))  # some files hold more banks
         cx, cy = (k % sw) * 8, (k // sw) * 8
         src = lambda y, x: (7 - y if vf else y) * 8 + (7 - x if hf else x)  # noqa: E731
         block = [tiles[t][src(y, x)] for y in range(8) for x in range(8)]  # screen orientation
@@ -151,10 +185,11 @@ if __name__ == '__main__':
     cmd, nid, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
     _, c = text.load_rom()
     byid = {f['id']: f for f in c.files}
-    g, p, s = (c.get(byid[nid + k]) for k in range(3))
+    recipe = recipes().get(f'{nid:05d}', {})
+    g, p, s = (c.get(byid[k]) for k in files(nid, recipe))
     if cmd == 'show':
         im = player_view(g, p, s)
     else:
-        _, ng, ns = apply(g, p, s, recipes()[f'{nid:05d}'])
+        _, ng, ns = apply(g, p, s, recipe)
         im = player_view(ng, p, ns)  # re-render from the written data: shows what the game will draw
     im.resize((im.width * 2, im.height * 2), Image.NEAREST).save(out)

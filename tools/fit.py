@@ -64,6 +64,8 @@ def _break_score(word, k):
         return 4
     if letters(head) < 3 or letters(tail.rstrip('.,!?;:)]>"\'')) < 3:
         return 0
+    if head[-1] == head[-2] and head[-1] in 'bdgmnprt':
+        return 1  # doubled before a suffix: "transmit-ter", not "transmitt-er" (but "pass-ing", "tell-ing")
     if tail.lower().rstrip('.,!?;:)]>"\'').startswith(SUFFIXES):
         return 3
     if head[-1].isalpha() and tail[0].isalpha() and head[-1] not in VOWELS and tail[0] not in VOWELS:

@@ -9,7 +9,8 @@ Skill: translate-retro-game (plugin, enabled in .claude/settings.json); `python 
 - Extract:  `python -X utf8 tools/text.py extract` (writes missing script/*.json only)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/sigma_en.nds --out work/qa/smoke --route tools/routes/newgame.txt --shot-every 150 --smoke --sheet`
 - Debug:    `python -X utf8 tools/debug/tour.py [TABLE..]` plays dialogue events from a cold boot (no save) ->
-  work/qa/events/<table>/sheet.png + report.tsv (rows shown/total); `--rooms [N..]` warps to rooms, `--scenes` menus. See tools/debug/.
+  work/qa/events/<table>/sheet.png + report.tsv (rows shown/total); `--rooms [N..]` warps to rooms, `--scenes` menus.
+  `tools/debug/rows.py --only ID,..` draws single dialogue rows in the bubble. See tools/debug/.
 - Review:   `python -X utf8 tools/batches.py chapters` + docs/story-reviewer-brief.md; fixes: `tools/batches.py fix FILE --dry`, then `fix FILE`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (all gates, patch, re-apply, audit, zip) -> release/.
   Never publish, push or upload without the maintainer's say-so.
@@ -22,7 +23,8 @@ Skill: translate-retro-game (plugin, enabled in .claude/settings.json); `python 
 - Table metadata (form, font per table): `tools/tables.json` (committed; regenerate with `tools/batches.py meta`, needs ROM).
 - Code: `tools/` cpk.py (CPK/@UTF/CRILAYLA), rom.py (NitroFS cpk swap), strtab.py, text.py, build.py, nftr.py (fonts),
   scredit.py (screens, font/screens*.json), sprite.py (sprite cells, font/sprites.json), dlgfont.py (dialogue + arm9
-  PATCH), gridfont.py (two-line skill names). Fonts and licences: docs/fonts.md.
+  PATCH), gridfont.py (two-line skill names), echofont.py (long Echo
+  names and Glossary terms). Fonts and licences: docs/fonts.md.
 - Load a save: `--sav F.dsv --route tools/routes/continue.txt`. Make one without playing: tools/debug/capture.lua +
   mksave.py (card +0xa = room). Savestates go stale after any rebuild that changes file sizes (hang on loading).
 

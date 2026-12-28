@@ -238,27 +238,27 @@
    ]
   },
   "song_eq": {
-   "text": "Song\nequipped",
+   "text": "Song\nin use",
    "box": [
     0,
-    78,
-    47,
+    80,
+    40,
     103
    ],
    "clear": true,
-   "align": "left",
+   "align": "center",
    "size": 8
   },
   "god_eq": {
-   "text": "God\nequipped",
+   "text": "God\nin use",
    "box": [
     0,
     103,
-    47,
+    40,
     128
    ],
    "clear": true,
-   "align": "left",
+   "align": "center",
    "size": 8
   }
  },
@@ -348,7 +348,11 @@
     24
    ],
    "border": 1,
-   "wipe_mode": "row"
+   "wipe_mode": "row",
+   "face": [
+    0,
+    56
+   ]
   },
   "system": {
    "text": "System",
@@ -370,7 +374,11 @@
     56
    ],
    "border": 1,
-   "wipe_mode": "row"
+   "wipe_mode": "row",
+   "face": [
+    0,
+    56
+   ]
   },
   "notes": {
    "text": "Notes",
@@ -392,7 +400,11 @@
     104
    ],
    "border": 1,
-   "wipe_mode": "row"
+   "wipe_mode": "row",
+   "face": [
+    0,
+    56
+   ]
   },
   "cards": {
    "text": "Shiki\nCards",
@@ -403,7 +415,11 @@
     128
    ],
    "border": 1,
-   "wipe_mode": "row"
+   "wipe_mode": "row",
+   "face": [
+    0,
+    56
+   ]
   }
  },
  "08634": {
@@ -573,7 +589,6 @@
  "08635": {
   "msg": {
    "outline": null,
-   "font": "DejaVuSans.ttf",
    "size": 10,
    "border": 1,
    "text": "Failed to load data.\nTurn the power off\nand reinsert the card.",
@@ -588,7 +603,6 @@
  "08636": {
   "msg": {
    "outline": null,
-   "font": "DejaVuSans.ttf",
    "size": 10,
    "border": 1,
    "text": "Initialization failed.\nTurn the power off\nand reinsert the card.",

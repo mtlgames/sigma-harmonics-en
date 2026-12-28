@@ -1,0 +1,985 @@
+# id, reason: strings textcover.py has no draw record for (v1.0 build).
+03964:0000	table loads with the System screens but its line was not seen there; fits the title bar by width
+03966:0000	table loads with the System screens but its line was not seen there; fits the title bar by width
+04388:0000	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0001	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0002	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0014	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0015	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0016	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0017	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0029	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0030	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0031	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0032	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0033	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0035	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0036	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0038	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0050	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0051	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0052	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0053	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0054	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0055	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0056	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0057	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0058	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0059	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0060	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0061	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0062	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0063	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0064	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0065	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0066	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0067	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0068	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0069	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0070	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0071	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0072	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0073	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0074	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0075	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0076	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0077	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0078	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0079	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0080	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0081	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0082	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0083	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0084	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0085	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0086	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0087	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0088	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0089	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0090	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0091	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0092	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0093	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0094	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0095	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0096	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0097	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0098	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0099	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0100	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0101	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0102	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0103	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0104	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0105	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0107	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0108	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0109	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0110	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0111	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0112	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0113	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0114	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0115	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0116	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0117	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0118	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0119	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0120	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0121	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0122	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0123	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0124	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0125	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0126	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0127	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0128	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0129	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0130	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0131	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0132	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0133	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0134	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0135	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0136	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0137	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0138	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0139	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0140	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0141	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0142	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0143	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0144	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0145	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0146	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0147	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0148	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0149	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0150	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0151	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0152	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0153	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0154	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0155	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0156	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0157	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0158	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0159	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0160	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0161	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0162	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0163	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0164	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0165	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0166	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0167	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0168	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0169	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0170	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0171	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0172	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0173	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0174	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0175	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0176	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0177	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0178	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0179	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0180	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0181	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0182	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0183	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0184	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0185	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0186	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0187	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0188	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0189	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0190	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0191	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0192	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0193	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0194	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0195	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0196	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0197	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0198	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0199	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0200	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0201	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0202	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0203	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0204	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0205	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0206	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0207	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0208	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0209	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0210	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0211	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0212	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0213	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0214	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0215	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0216	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0217	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0218	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0219	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0220	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0221	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0222	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0223	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0224	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0225	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0226	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0227	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0228	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0229	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0230	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0231	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0232	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0233	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0234	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0235	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0236	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0237	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0238	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0239	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0240	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0241	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0242	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0243	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0244	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0245	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0246	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0247	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0248	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0249	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0250	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0251	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0252	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0253	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0254	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0255	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0256	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0257	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0258	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0259	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0260	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0261	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0262	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0263	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0264	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0265	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0266	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0267	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0268	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0269	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0270	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0271	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0272	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0273	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0274	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0275	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0276	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0277	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0278	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0279	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0280	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0281	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0282	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0283	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0284	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04388:0285	table never loaded on any screen reached, id not in the program: old master copy, same lines as the live menu tables
+04697:0000	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04697:0001	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04697:0013	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04697:0014	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04705:0000	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04705:0001	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04705:0013	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04705:0014	error text for a damaged save or a card fault: needs broken hardware or data; checked by width only
+04716:0000	title bar when a card needs a target place; not reached, same bar as 04716:0001 and shorter than its limit
+04716:0001	seen on the v1.0 build: Shiki Cards, using Tetsugyuu (screen reached by playing; no text log there)
+04719:0000	line for the Config title bar, which showed 04732 instead; fits by width
+04726:0000	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0001	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0002	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0003	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0004	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0005	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0006	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0007	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0008	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0009	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0010	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0011	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0012	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0013	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0014	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0015	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0016	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0017	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0018	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0019	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0020	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0021	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0022	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0023	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0024	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0025	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0026	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0027	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0028	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0029	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0030	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0031	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0032	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0033	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0034	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0035	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0036	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0037	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0038	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0039	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0040	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0041	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0042	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0043	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0044	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0045	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0046	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0047	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0048	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0049	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0050	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0051	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0052	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0053	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0054	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0055	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0056	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0057	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0058	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0059	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0061	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0062	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0063	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0064	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0065	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0066	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0067	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0068	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0069	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0070	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0071	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0072	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0073	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0074	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0075	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0076	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0077	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0078	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0079	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0080	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0081	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0082	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0083	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0084	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0085	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0086	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0087	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0088	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0089	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0090	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0091	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0092	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0093	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0094	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0095	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0096	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0097	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0098	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0099	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0100	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0101	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0102	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0103	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0104	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0105	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0106	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0107	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0108	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0109	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0110	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0111	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0112	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0113	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0114	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0115	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0116	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0117	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0118	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0119	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0120	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0121	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0122	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0123	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0124	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0126	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0127	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0128	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0129	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0130	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0131	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0132	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0133	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0134	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0135	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0136	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0137	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0138	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0139	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0140	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0141	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0142	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0143	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0144	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0145	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0146	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0147	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0148	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0149	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0150	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0151	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0152	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0153	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0154	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0155	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0156	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0157	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0158	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0159	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0160	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0161	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0162	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0163	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0164	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0165	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0166	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0167	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0168	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0169	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0170	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0171	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0172	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0173	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0174	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0175	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0176	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0177	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0178	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0179	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0180	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0181	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0182	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0183	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0184	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0185	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0186	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0187	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0188	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0189	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0190	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0191	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0192	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0193	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0194	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0195	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0196	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0197	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0198	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0199	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0200	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0201	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0202	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0203	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0204	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0205	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0206	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0207	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0208	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0209	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0210	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0211	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0212	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0213	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0214	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0215	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0216	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0217	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0218	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0219	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0220	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0221	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0222	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04726:0223	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04729:0001	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0002	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0003	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0004	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0005	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0006	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0007	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0008	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0009	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0010	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0011	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0012	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0013	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0014	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0015	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0016	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0017	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0018	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0019	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0020	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0021	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0022	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0023	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04729:0024	hour of the time-change screen: the game draws it as a picture, table text not seen; same width for every hour
+04732:0000	seen on the v1.0 build: Config title bar (screen reached by playing; no text log there)
+04739:0000	seen on the v1.0 build: Glossary title bar (screen reached by playing; no text log there)
+04739:0001	title bar of the Glossary's Explanation page; not reached, same bar as 04739:0000, fits by width
+04985:0000	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0001	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0002	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0003	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0004	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0005	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0006	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0007	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0008	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0009	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0010	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0011	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0012	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0013	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0014	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0015	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0016	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0017	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0018	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0019	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0020	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0021	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0022	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0023	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0024	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0025	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0026	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0027	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0028	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0029	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0030	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0031	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0032	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0033	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0034	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0035	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0036	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0037	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0038	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0039	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0040	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0041	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0042	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0043	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0044	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0045	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0046	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0047	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0048	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0049	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0050	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0051	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0052	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0053	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0054	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0055	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0056	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0057	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0058	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0059	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0061	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0062	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0063	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0064	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0065	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0066	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0067	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0068	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0069	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0070	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0071	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0072	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0073	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0074	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0075	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0076	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0077	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0078	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0079	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0080	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0081	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0082	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0083	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0084	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0085	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0086	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0087	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0088	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0089	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0090	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0091	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0092	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0093	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0094	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0095	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0096	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0097	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0098	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0099	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0100	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0101	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0102	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0103	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0104	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0105	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0106	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0107	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0108	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0109	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0110	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0111	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0112	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0113	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0114	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0115	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0116	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0117	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0118	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0119	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0120	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0121	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0122	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0123	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0124	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0126	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0127	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0128	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0129	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0130	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0131	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0132	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0133	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0134	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0135	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0136	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0137	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0138	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0139	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0140	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0141	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0142	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0143	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0144	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0145	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0146	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0147	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0148	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0149	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0150	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0151	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0152	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0153	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0154	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0155	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0156	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0157	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0158	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0159	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0160	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0161	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0162	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0163	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0164	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0165	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0166	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0167	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0168	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0169	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0170	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0171	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0172	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0173	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0174	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0175	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0176	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0177	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0178	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0179	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0180	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0181	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0182	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0183	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0184	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0185	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0186	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0187	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0188	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0189	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0190	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0191	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0192	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0193	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0194	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0195	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0196	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0197	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0198	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0199	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0200	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0201	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0202	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0203	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0204	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0205	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0206	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0207	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0208	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0209	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0210	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0211	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0212	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0213	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0214	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0215	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0216	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0217	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0218	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0219	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0220	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0221	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0222	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+04985:0223	table never loaded on any screen reached, id not in the program: copy of 05609, whose rows were all drawn
+06365:0001	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0002	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0003	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0004	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0005	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0006	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0007	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0008	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0009	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0010	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0011	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0012	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0013	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0014	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0015	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0016	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0017	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0018	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0019	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0020	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0021	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0022	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0023	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0024	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0025	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0026	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0027	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0028	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0029	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0030	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0031	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0032	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0033	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0034	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0035	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0036	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0037	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0038	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0039	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0040	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0041	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0042	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0043	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0044	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0045	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0046	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0047	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0048	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0049	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0050	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0051	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0052	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0053	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0054	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0055	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0056	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0057	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0058	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0059	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0060	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0061	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0062	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0063	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0065	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0066	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0067	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0068	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0069	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0070	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0071	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0072	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0073	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0074	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0075	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0076	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0077	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0078	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0079	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0080	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0081	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0082	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0083	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0084	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0085	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0086	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0087	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0088	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0089	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0090	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0091	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0092	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0093	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0094	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0095	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0096	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0097	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0098	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0099	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0100	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0101	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0102	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0103	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0104	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0105	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0106	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0107	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0108	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0109	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0110	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0111	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0112	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0113	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0114	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0115	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0116	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0117	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0118	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0119	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0120	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0121	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0122	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0123	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0124	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0125	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0126	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0127	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0128	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0129	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0131	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0132	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0133	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0134	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0135	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0136	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0137	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0138	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0139	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0140	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0141	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0142	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0143	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0144	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0145	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0146	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0147	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0148	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0149	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0150	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0151	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0152	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0153	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0154	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0155	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0156	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0157	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0158	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0159	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0160	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0161	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0162	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0163	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0164	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0165	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0166	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0167	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0168	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0169	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0170	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0171	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0172	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0173	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0174	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0175	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0176	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0177	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0178	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0179	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0180	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0181	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0182	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0183	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0184	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0185	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0186	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0187	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0188	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0189	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0190	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0191	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0192	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0193	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0194	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0195	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0196	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0197	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0198	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0199	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0200	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0201	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0202	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0203	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0204	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0205	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0206	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0207	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0208	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0209	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0210	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0211	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0212	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0213	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0214	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0215	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0216	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0217	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0218	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0219	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0220	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0221	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0222	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0223	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0224	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0225	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0226	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0227	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0228	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0229	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0230	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0231	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0232	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0233	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0234	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0235	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0236	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0237	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0238	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0239	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0240	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0241	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0242	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0243	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0244	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0245	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0246	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0247	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0248	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0249	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0250	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06365:0251	table never loaded on any screen reached, id not in the program: old draft of the battle list (Debug Door Strike, Card 01)
+06413:0148	same text as 06413:0147, which was drawn (placeholder place name)

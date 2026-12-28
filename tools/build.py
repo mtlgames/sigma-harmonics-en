@@ -15,6 +15,7 @@ import batches  # noqa: E402
 import check_rom  # noqa: E402
 import dlgfont  # noqa: E402
 import fit  # noqa: E402
+import echofont  # noqa: E402
 import gridfont  # noqa: E402
 import latin  # noqa: E402
 import nftr  # noqa: E402
@@ -62,7 +63,7 @@ def fonts(c):
         if f['usize'] < 4 or c.head(f)[:4] != b'RTFN':
             continue
         x = c.get(f)
-        new = latin.add_ascii(x, condensed=f['id'] == gridfont.BANNER_FONT)
+        new = latin.add_ascii(x, condensed=f['id'] == gridfont.BANNER_FONT, tight=f['id'] in echofont.TIGHT)
         out[f['id']] = (new, len(new))
     return out
 
@@ -82,6 +83,9 @@ def export(script, meta):
     (BUILD / 'strings.tsv').write_text(''.join(f'{i}\t{a:X}\n' for i, _, a, _, _ in rows), encoding='utf-8', newline='\n')
 
 
+TITLE = 'Sigma Harmonics\nSQUARE ENIX'  # console menu
+
+
 def main(argv):
     check_rom.check()
     data, c = text.load_rom()
@@ -97,6 +101,7 @@ def main(argv):
     else:
         meta = batches.load_meta()
         export(script, meta)
+        echo = echofont.Plan(script[4390] + script[4741])
         dlg = []
         for fid, rows in script.items():
             for r in rows:
@@ -104,7 +109,7 @@ def main(argv):
                     r['en'] = fit.fit_dialogue(r['en'])
                     dlg.append(r)
                 elif r['en'] and not gridfont.is_grid(r['id']):  # grid names: see gridfont, encoded below
-                    r['en'] = to_fullwidth(r['en'])
+                    r['en'] = echo.encode(r) if echofont.chunked(r) else to_fullwidth(r['en'])
         keep = {ch for rows in script.values() for r in rows if not r['en'] for ch in r['jp']}  # still Japanese
         taken, grids = set(nftr.codes(c.get(byid[gridfont.FONT]))), {}
         for style in sorted(set(gridfont.STYLES.values())):  # chunk codes of every style share the font's free range
@@ -131,21 +136,24 @@ def main(argv):
         for k, style in enumerate(grids):
             new = grids[style].font(new, recell=k == 0)  # the cell grows once
         rep[gridfont.FONT] = (new, len(new))
+        for fid in echofont.FONTS:
+            new = echo.font(rep[fid][0], fid in echofont.TIGHT)
+            rep[fid] = (new, len(new))
     for tid, recipe in texedit.recipes().items():  # English UI textures (font/textures.json)
         _, new = texedit.apply(tid, recipe, c.get(byid[int(tid)]))
         rep[int(tid)] = (new, len(new))
-    todo = [(int(sid), recipe) for sid, recipe in scredit.recipes().items()]  # English full-screen graphics (font/screens*.json)
+    todo = [(scredit.files(sid, recipe), recipe) for sid, recipe in scredit.recipes().items()]  # English full-screen graphics (font/screens*.json)
     with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:  # each screen is independent, ~0.4 s
-        for (n, _), (g, s) in zip(todo, ex.map(_screen, [[c.get(byid[n + k]) for k in range(3)] + [r] for n, r in todo],
+        for ((n, _, m), _), (g, s) in zip(todo, ex.map(_screen, [[c.get(byid[k]) for k in ids] + [r] for ids, r in todo],
                                                chunksize=8), strict=True):
-            rep[n], rep[n + 2] = (g, len(g)), (s, len(s))
+            rep[n], rep[m] = (g, len(g)), (s, len(s))
     for sid, recipe in sprite.recipes().items():  # English sprite labels (font/sprites.json)
         n = int(sid)
         g = sprite.apply(*(c.get(byid[n + k]) for k in (-1, 0, 1)), recipe)
         rep[n] = (g, len(g))
     BUILD.mkdir(exist_ok=True)
     new_rom = rom.put_cpk(data, c.build(rep))
-    out.write_bytes(dlgfont.patch_arm9(new_rom) if plan else new_rom)
+    out.write_bytes(rom.menu_title(dlgfont.patch_arm9(new_rom), TITLE) if plan else new_rom)
     print(f'build: {len(rep)} files changed -> {out}')
 
 

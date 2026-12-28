@@ -20,6 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import fit  # noqa: E402
+import echofont  # noqa: E402
 import gridfont  # noqa: E402
 import latin  # noqa: E402
 import nftr  # noqa: E402
@@ -91,18 +92,19 @@ def limit_of(row, m):
     near = [_jp_budget(jp, m['cell']) for jp in _ui_budget.get(row['id'], [row['jp']])] or [_jp_budget(row['jp'], m['cell'])]
     px = max(px for _, px in near)
     measured = [v for k, v in MEASURED.items() if row['id'].startswith(k)]
-    return max(n for n, _ in near), measured[0] if measured else max(px, PROVISIONAL.get(int(row['id'][:5]), 0))
+    return max(n for n, _ in near), measured[0] if measured else px
 
 
-# Term/skill lists: full names don't fit the JP-sized budget; box width unverified in game (docs/re/verify.md)
-PROVISIONAL = {4741: 156, 4726: 210}
 # Widths measured in game (id prefix -> px); override the budgets above
 MEASURED = {
     '06413': 129,       # field location label, 128 px to the screen edge after the dlgfont.PATCH canvas move; the
                         # whole-pixel metric reads "Kurogami Mansion Stop" as 129 px, in game it ends well short (2026-10)
     '04695:003': 54,    # save/load card chapter, before the fixed hour column
     '04703:003': 54,
-    '04700': 113,       # save/load card location line, to the card border (narrow font: ~0.82 px per lint px)
+    **{f'05609:{k:04d}': 108 for k in range(126, 138)},  # job name at the top of Descent: 98 px in its narrower font
+    **dict.fromkeys(('04726', '04985', '05609', '06365'), 188),  # battle bar: 192 px, text starts at 3
+    '06813': 112,       # Notebook event button: 122 px wide, text starts at 6
+    '04700': 113,      # save/load card location line, to the card border (narrow font: ~0.82 px per lint px)
     '04708': 113,
 }
 TERM_EXEMPT = ('04695:003', '04703:003')  # save card chapter: numerals only (I, Hidden III), no room for "Movement"
@@ -128,6 +130,8 @@ def errors(row, en, m):
         out.append('leading blank of the JP lost')
     if gridfont.is_grid(row['id']):  # skill names drawn as pixel chunks (Descent grid, battle cards)
         return out + gridfont.errors(en, gridfont.style_of(row['id']))
+    if en and row['id'].startswith(('04390', '04741')):
+        return out + echofont.errors({**row, 'en': en})
     nlines, px = limit_of(row, m)
     if m['form'] == 'dlg':
         try:
@@ -135,7 +139,7 @@ def errors(row, en, m):
         except ValueError as e:
             out.append(f'too long for the box: {e}')
     else:
-        ui = m['font'] != 4387
+        ui = m['font'] != 4387 or row['id'].startswith('06813')  # the Notebook draws its events in the small font
         lines = en.split(fit.NL)
         if len(lines) > nlines:
             out.append(f'{len(lines)} lines, max {nlines}')

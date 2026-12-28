@@ -1,4 +1,4 @@
-# Sigma Harmonics (Nintendo DS) - English patch v{VERSION} (beta)
+# Sigma Harmonics (Nintendo DS) - English patch v{VERSION}
 
 Unofficial fan translation of **Sigma Harmonics** (シグマ ハーモニクス, Square Enix / Think Garage, 2008) into English.
 This is a patch only. It contains no game data; you need your own dump of the Japanese game.
@@ -21,23 +21,23 @@ This is a patch only. It contains no game data; you need your own dump of the Ja
 Start a **new game or load a save** with the patched ROM. Existing save files work (checked with an end-game save);
 savestates made with another build do not.
 
-## Changes in v0.9.1
-- Battle: the player's skill name now shows in the top-screen action banner (it was blank), in a narrower font so
-  every name fits; skill names under the battle cards are centred again.
-- Dialogue: the page cursor sits alone on its own line, centred under the text; no more stray gaps or squeezed spaces between letters.
-- Ellipsis-only lines ("...", "...?", "...!!") were left in Japanese and showed as vertical dots; now English.
+## Changes since v0.9.1
+- The whole script was read again against the Japanese: over 300 lines changed (wrong speaker or clue names, stiff or
+  unclear lines) and names made the same everywhere. Clues, hints and room names now match between story, menus and hints.
+- Super Reasoning: long Echo descriptions no longer run off the screen, and long Echo names no longer overlap.
+- Glossary, Notebook and battle Job Change labels that were cut off now fit.
+- Graphics: cleaner menu buttons, clock and rank screens; the last Japanese label on the Great Clock screen is now English.
+- The console's menu shows the English title.
 
 ## Tested on
-DeSmuME 0.9.14 (x64, JIT on and off). Not tested on real hardware or other emulators.
+DeSmuME (x64). Not tested on real hardware or other emulators.
 
-## Known issues (beta)
+## Known limits
 - Skill names on the Descent grid and under the battle cards that are too wide for one line are shown on two lines of a
-  tiny capital-letter font; it is readable but small. Names that fit stay normal.
-- Checked in-game: the opening, field menus, notebook, save/load, the Descent screen and the first battle. Later chapters,
-  other battles and the rarely used screens have not all been seen, so a wrong-sized box or a leftover Japanese label is
-  possible. Please report them with a screenshot.
-- Not verified on screen: the "Hidden Movement III" Notebook button.
-- A character with no glyph in a font can hang the game; every character the English text uses was added to the fonts.
+  tiny capital-letter font. Some players also find the dialogue font hard to read.
+- Every line of dialogue was checked in the game's speech bubble, and the menus, sample story scenes, battles and Super
+  Reasoning were checked in the game, but it has not been played from start to finish. If you find a problem, please
+  report it with a screenshot.
 
 ## Credits
 - Translation, ROM tool-chain and QA: minhnhattonthat, with extensive AI assistance (Claude by Anthropic) for translation drafts, the
