@@ -142,11 +142,11 @@ def main(argv):
     for tid, recipe in texedit.recipes().items():  # English UI textures (font/textures.json)
         _, new = texedit.apply(tid, recipe, c.get(byid[int(tid)]))
         rep[int(tid)] = (new, len(new))
-    todo = [(int(sid), recipe) for sid, recipe in scredit.recipes().items()]  # English full-screen graphics (font/screens*.json)
+    todo = [(scredit.files(sid, recipe), recipe) for sid, recipe in scredit.recipes().items()]  # English full-screen graphics (font/screens*.json)
     with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:  # each screen is independent, ~0.4 s
-        for (n, _), (g, s) in zip(todo, ex.map(_screen, [[c.get(byid[n + k]) for k in range(3)] + [r] for n, r in todo],
+        for ((n, _, m), _), (g, s) in zip(todo, ex.map(_screen, [[c.get(byid[k]) for k in ids] + [r] for ids, r in todo],
                                                chunksize=8), strict=True):
-            rep[n], rep[n + 2] = (g, len(g)), (s, len(s))
+            rep[n], rep[m] = (g, len(g)), (s, len(s))
     for sid, recipe in sprite.recipes().items():  # English sprite labels (font/sprites.json)
         n = int(sid)
         g = sprite.apply(*(c.get(byid[n + k]) for k in (-1, 0, 1)), recipe)

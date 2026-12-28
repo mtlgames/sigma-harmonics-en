@@ -92,17 +92,16 @@ def limit_of(row, m):
     near = [_jp_budget(jp, m['cell']) for jp in _ui_budget.get(row['id'], [row['jp']])] or [_jp_budget(row['jp'], m['cell'])]
     px = max(px for _, px in near)
     measured = [v for k, v in MEASURED.items() if row['id'].startswith(k)]
-    return max(n for n, _ in near), measured[0] if measured else max(px, PROVISIONAL.get(int(row['id'][:5]), 0))
+    return max(n for n, _ in near), measured[0] if measured else px
 
 
-# Term/skill lists: full names don't fit the JP-sized budget; box width unverified in game (docs/re/verify.md)
-PROVISIONAL = {4726: 210}
 # Widths measured in game (id prefix -> px); override the budgets above
 MEASURED = {
     '06413': 129,       # field location label, 128 px to the screen edge after the dlgfont.PATCH canvas move; the
                         # whole-pixel metric reads "Kurogami Mansion Stop" as 129 px, in game it ends well short (2026-10)
     '04695:003': 54,    # save/load card chapter, before the fixed hour column
     '04703:003': 54,
+    **dict.fromkeys(('04726', '04985', '05609', '06365'), 188),  # battle bar: 192 px, text starts at 3
     '06813': 112,       # Notebook event button: 122 px wide, text starts at 6
     '04700': 113,      # save/load card location line, to the card border (narrow font: ~0.82 px per lint px)
     '04708': 113,

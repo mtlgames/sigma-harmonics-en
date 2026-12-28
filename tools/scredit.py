@@ -31,6 +31,11 @@ import texedit  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def files(sid, recipe):
+    """Ids of the tiles, palette and screen; a recipe names them under "files" when they don't follow each other."""
+    return recipe.get('files') or [int(sid) + k for k in range(3)]
+
+
 def recipes():
     """All recipes from font/screens*.json (one file per group of screens)."""
     out = {}
@@ -180,10 +185,11 @@ if __name__ == '__main__':
     cmd, nid, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
     _, c = text.load_rom()
     byid = {f['id']: f for f in c.files}
-    g, p, s = (c.get(byid[nid + k]) for k in range(3))
+    recipe = recipes().get(f'{nid:05d}', {})
+    g, p, s = (c.get(byid[k]) for k in files(nid, recipe))
     if cmd == 'show':
         im = player_view(g, p, s)
     else:
-        _, ng, ns = apply(g, p, s, recipes()[f'{nid:05d}'])
+        _, ng, ns = apply(g, p, s, recipe)
         im = player_view(ng, p, ns)  # re-render from the written data: shows what the game will draw
     im.resize((im.width * 2, im.height * 2), Image.NEAREST).save(out)
