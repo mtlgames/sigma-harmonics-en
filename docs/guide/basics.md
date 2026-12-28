@@ -134,7 +134,7 @@ The tutorial calls these the "Song" and "God" buttons. On screen in v1.0 they re
 
 ## Saving
 
-Open **Menu**, then **System**, then **Save**. The game also offers to save after each Movement. Save before you start **Super Reasoning** and before a
+Open **Menu**, then **System**, then **Save**. The game also offers to save after each Movement. (We saw both, but did not test a full save and load.) Save before you start **Super Reasoning** and before a
 boss.
 
 You can replay a finished Movement from **Movements** in the **System** menu. It restarts from the beginning, and the
