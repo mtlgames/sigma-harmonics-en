@@ -20,7 +20,7 @@ helps most.
 
 ## Translation status
 
-Current release: **v1.0**. Everything the game shows is translated.
+Current release: **v1.0**. All known text is translated.
 
 | Part | Status |
 |---|---|
