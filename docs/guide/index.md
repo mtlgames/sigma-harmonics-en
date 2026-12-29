@@ -24,6 +24,7 @@ It is written for the English patch v1.0. Other versions may word things differe
 | [Walkthrough: Movement V](walkthrough/movement-5.md) | The same, for the fifth case | Clue names are folded away |
 | [Walkthrough: Movement VI](walkthrough/movement-6.md) | The same, for the sixth part | Late places are folded away |
 | [Walkthrough: Hidden Movement III](walkthrough/hidden-movement-3.md) | How to unlock the first extra case, and how to play it | Clue names are folded away |
+| [Walkthrough: Death Movement](walkthrough/death-movement.md) | How to unlock the second extra case, and how to play it | Clue names are folded away |
 | [Super Reasoning](reasoning.md) | How the board works and how you are ranked | None |
 | [Hints and answers: Prelude and Movement I](reasoning/movement-1.md) | Step-by-step hints, then the solution | Answers are folded away |
 | [Hints and answers: Movement II](reasoning/movement-2.md) | The same, for the second case | Answers are folded away |
@@ -32,13 +33,10 @@ It is written for the English patch v1.0. Other versions may word things differe
 | [Hints and answers: Movement V](reasoning/movement-5.md) | The same, for the fifth case | Answers are folded away |
 | [Hints and answers: Movement VI](reasoning/movement-6.md) | The same, for the sixth part | The questions are spoilers too |
 | [Hints and answers: Hidden Movement III](reasoning/hidden-movement-3.md) | The same, for the first extra case | Answers are folded away |
+| [Hints and answers: Death Movement](reasoning/death-movement.md) | The same, for the second extra case | The questions are spoilers too |
 
 Anything that gives away a clue or an answer sits behind a line you have to click. Hints come in steps: a nudge, a stronger
 hint, then the answer.
-
-## Not written yet
-
-Death Movement.
 
 ## How this was checked
 
