@@ -123,7 +123,8 @@ If you lose a random battle, you wake up in the **Great Clock Chamber** at the s
 
 From Movement II on, special markers move about on the map.
 
-- A **Karma Ouma** is far stronger than anything else in the field. Neon warns you when one is near. Leave the room, or use a card.
+- A **Karma Ouma** is far stronger than anything else in the field, and it follows you. Leave the room, or use a card. If you beat one, your
+  highest HP goes up by about 10%.
 - The Divine Spirits are the opposite: you want to catch them. They hide, and test you with a contest. Winning refills card uses and more.
 
 ![The pieces on the map](img/map-pieces.png)
@@ -140,10 +141,10 @@ Your cards do more than change the hour. Open **Menu**, then **Shiki Cards**. Us
 | Effect | What it does | Cards we checked |
 |---|---|---|
 | **Insight** | Finds Soul Shadows | **Ryuujin**, **Orochi**, **Wakakoma** |
-| **Invisible** | Hides you for a while, so no Ouma attack | **Youshin**, **Inuboe** |
+| **Invisible** | Hides you for a while, so no ordinary Ouma attack. A **Karma Ouma** still can | **Youshin**, **Inuboe** |
 | **Return** | Takes you to the **Great Clock Chamber** at once | **Gessei**, **Tetsugyuu** |
 | **Stop** | Stops Karma Ouma and Divine Spirits for a moment | **Juuou** |
-| **Swap** | Trades places with a Karma Ouma or a Divine Spirit | **Shiratori** |
+| **Swap** | Trades places with a Karma Ouma or a Divine Spirit. Touch its room on the map | **Shiratori** |
 
 ## SP
 
@@ -175,7 +176,7 @@ The tutorial calls these the "Song" and "God" buttons. On screen in v1.0 they re
 
 ## Saving
 
-Open **Menu**, then **System**, then **Save**. The game also offers to save after each Movement. Save before you start **Super Reasoning** and before a
+Open **Menu**, then **System**, then **Save**. We saved, switched the game off and loaded again, and everything was there. The game also offers to save after each Movement. Save before you start **Super Reasoning** and before a
 boss.
 
 You can replay a finished Movement from **Movements** in the **System** menu. It restarts from the beginning, and the
