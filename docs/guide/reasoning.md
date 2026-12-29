@@ -38,3 +38,4 @@ A good rank makes the boss weaker, gives more SP and may give a new card. It is 
 | Movement III | [Hints and answers](reasoning/movement-3.md) |
 | Movement IV | [Hints and answers](reasoning/movement-4.md) |
 | Movement V | [Hints and answers](reasoning/movement-5.md) |
+| Movement VI | [Hints and answers](reasoning/movement-6.md) |
