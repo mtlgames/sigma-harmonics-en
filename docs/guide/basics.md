@@ -126,6 +126,13 @@ From Movement II on, special markers move about on the map.
 - A **Karma Ouma** is far stronger than anything else in the field. Neon warns you when one is near. Leave the room, or use a card.
 - The Divine Spirits are the opposite: you want to catch them. They hide, and test you with a contest. Winning refills card uses and more.
 
+![The pieces on the map](img/map-pieces.png)
+
+On the map the white piece is you, a red one is a **Karma Ouma**, and a gold one is a Divine Spirit.
+
+The contest is a battle with a rule. You may have to change your song, change your form, or just win. A new form can lack **Heal**, so
+change back once the rule is met.
+
 ### Cards in the field
 
 Your cards do more than change the hour. Open **Menu**, then **Shiki Cards**. Using one costs one use.
@@ -134,8 +141,9 @@ Your cards do more than change the hour. Open **Menu**, then **Shiki Cards**. Us
 |---|---|---|
 | **Insight** | Finds Soul Shadows | **Ryuujin**, **Orochi**, **Wakakoma** |
 | **Invisible** | Hides you for a while, so no Ouma attack | **Youshin**, **Inuboe** |
-| **Return** | Takes you to the **Great Clock Chamber** at once | **Gessei** |
+| **Return** | Takes you to the **Great Clock Chamber** at once | **Gessei**, **Tetsugyuu** |
 | **Stop** | Stops Karma Ouma and Divine Spirits for a moment | **Juuou** |
+| **Swap** | Trades places with a Karma Ouma or a Divine Spirit | **Shiratori** |
 
 ## SP
 
