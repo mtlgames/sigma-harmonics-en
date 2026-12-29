@@ -159,5 +159,13 @@ The proof is the Echo from 18:00, from the **Southwest Corridor**.
 
 ## What decides the rank
 
-We got rank S with exactly these answers. According to the game's files the last ball decides it. Other names and **NO** in question 5 lead to
-solutions that are worse. We did not play them.
+We got rank S with exactly these answers. The rest of the table is from the game's files.
+
+| Rank | What it takes |
+|---|---|
+| S | The right name with both Echoes, and the first layer solved right |
+| A | The right name, but either one Echo or one part of the first layer is missing |
+| B | Both of these are missing, or you name one of two other people and back it up |
+| C or D | A name without proof |
+
+A lower rank does not end the game. You can play the Movement again, and only your best rank is kept.

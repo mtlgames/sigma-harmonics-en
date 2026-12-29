@@ -176,7 +176,7 @@ Every trip costs one use of the card, and so does using it in the field. Keep on
 | 9 | **World Room** | 19:00 to 22:00 |
 
 We picked up No. 1 and No. 2. The others are from the game's files. We looked for No. 4, 6, 7 and 8 at 19:00 and saw no light, so something
-else may be needed first.
+else may be needed first. A beaten **Karma Ouma** can give you a Shard you do not have, and No. 3 may come only from one.
 
 <details>
 <summary>What the hints say</summary>

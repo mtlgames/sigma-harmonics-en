@@ -77,7 +77,7 @@ All three hours are open from the start. Your cards may differ from ours. We had
 | 6 | 19:00 | **Guest Room** |
 | 7 | 19:00 | **Kurogami Mansion**, the front steps |
 
-We got all seven. Enemies can drop them too: Nos. 1 to 4 came to us from battles, always the lowest number we did not have yet. The places of those
+We got all seven. A beaten **Karma Ouma** can give you one too: Nos. 1 to 4 came to us from battles, always the lowest number we did not have yet. The places of those
 four are from the game's files.
 
 <details>

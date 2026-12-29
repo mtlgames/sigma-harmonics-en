@@ -146,7 +146,8 @@ There is no Echo here, only scenes. They explain a lot, so watch them after the 
 | 7 | **Moonlit Room** | 14:00 |
 | 8 | **Living Room**, by the way in | 17:00 |
 
-We picked up No. 8. The others are from the game's files. We found no place for No. 5 there.
+We picked up No. 8. The others are from the game's files. We found no place for No. 5 there. A beaten
+**Karma Ouma** can give you a Shard you do not have, so No. 5 may come only from one.
 
 <details>
 <summary>What the hints say</summary>

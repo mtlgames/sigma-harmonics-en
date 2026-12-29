@@ -124,7 +124,8 @@ If you lose a random battle, you wake up in the **Great Clock Chamber** at the s
 From Movement II on, special markers move about on the map.
 
 - A **Karma Ouma** is far stronger than anything else in the field, and it follows you. Leave the room, or use a card. If you beat one, your
-  highest HP goes up by about 10%.
+  highest HP goes up by about 10%. That is the best way to get stronger. It can also fill
+  your cards or give you a **Shard of Truth**: we always got the lowest number we did not have yet.
 - The Divine Spirits are the opposite: you want to catch them. They hide, and test you with a contest. Winning refills card uses and more.
 
 ![The pieces on the map](img/map-pieces.png)
@@ -181,6 +182,11 @@ boss.
 
 You can replay a finished Movement from **Movements** in the **System** menu. It restarts from the beginning, and the
 screen shows your rank for each one.
+
+## Playing a Movement again
+
+Open **Menu**, then **System**, then **Movement Status**. Pick a Movement and choose **Start Movement**. You keep your cards, your forms and your
+highest HP, so old Movements become easy. Only your best rank counts. Save first: you leave the Movement you are in.
 
 ## Tips for beginners
 
