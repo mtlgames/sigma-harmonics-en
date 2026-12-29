@@ -33,3 +33,4 @@ A good rank makes the boss weaker, gives more SP and may give a new card. It is 
 |---|---|
 | Prelude and Movement I | [Hints and answers](reasoning/movement-1.md) |
 | Movement II | [Hints and answers](reasoning/movement-2.md) |
+| Movement III | [Hints and answers](reasoning/movement-3.md) |
