@@ -6,6 +6,8 @@ graphics recipes that build the patch.
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
 
+**Stuck?** Read the [player's guide](docs/guide/index.md): walkthroughs, stepwise hints and answers.
+
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 

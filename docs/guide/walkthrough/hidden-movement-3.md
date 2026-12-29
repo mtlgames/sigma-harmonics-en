@@ -18,7 +18,7 @@ You have to win four contests against the Divine Spirits. On the map they are th
 We won one contest in Movement III and two in Movement IV. The fourth we won after the ending: we loaded the save from the end of the game and played
 Movement II again. We do not know whether it also unlocks before you have finished Movement VI.
 
-To start it, open **Menu**, then **System**, then **Movement Status**. Go to the last page and pick **Hidden Movement III**, then
+To start it, open **Menu**, then **System**, then **Movements**. Go to the last page and pick **Hidden Movement III**, then
 **Start Movement**.
 
 ## At a glance

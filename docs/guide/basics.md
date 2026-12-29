@@ -142,9 +142,9 @@ Your cards do more than change the hour. Open **Menu**, then **Shiki Cards**. Us
 | Effect | What it does | Cards we checked |
 |---|---|---|
 | **Insight** | Finds Soul Shadows | **Ryuujin**, **Orochi**, **Wakakoma** |
-| **Invisible** | Hides you for a while, so no ordinary Ouma attack. A **Karma Ouma** still can | **Youshin**, **Inuboe** |
+| **Invisible** | Hides you for a while, so no ordinary Ouma attack. A **Karma Ouma** still can | **Youshin**, **Inuboe**, **Kyuuso** |
 | **Return** | Takes you to the **Great Clock Chamber** at once | **Gessei**, **Tetsugyuu** |
-| **Stop** | Stops Karma Ouma and Divine Spirits for a moment | **Juuou** |
+| **Stop** | Stops Karma Ouma and Divine Spirits for a moment | **Juuou**, **Shoujou**, **Yamakujira** |
 | **Swap** | Trades places with a Karma Ouma or a Divine Spirit. Touch its room on the map | **Shiratori** |
 
 ## SP
@@ -180,13 +180,10 @@ The tutorial calls these the "Song" and "God" buttons. On screen in v1.0 they re
 Open **Menu**, then **System**, then **Save**. We saved, switched the game off and loaded again, and everything was there. The game also offers to save after each Movement. Save before you start **Super Reasoning** and before a
 boss.
 
-You can replay a finished Movement from **Movements** in the **System** menu. It restarts from the beginning, and the
-screen shows your rank for each one.
-
 ## Playing a Movement again
 
-Open **Menu**, then **System**, then **Movement Status**. Pick a Movement and choose **Start Movement**. You keep your cards, your forms and your
-highest HP, so old Movements become easy. Only your best rank counts. Save first: you leave the Movement you are in.
+Open **Menu**, then **System**, then **Movements**. Pick a Movement and choose **Start Movement**. You keep your cards, your forms and your
+highest HP, so old Movements become easy. The screen shows your rank for each one, and only the best counts. Save first: you leave the Movement you are in.
 
 ## Tips for beginners
 

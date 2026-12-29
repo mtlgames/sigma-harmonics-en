@@ -10,7 +10,7 @@ away.
 Finish [Hidden Movement III](hidden-movement-3.md). Right after it the game tells you that the Movement can be chosen. According to the game's files you
 also need rank B or better in Movements I to VI and in Hidden Movement III. We had rank S in all of them.
 
-To start it, open **Menu**, then **System**, then **Movement Status**. Go to the last page and pick **Death Movement**, then **Start Movement**.
+To start it, open **Menu**, then **System**, then **Movements**. Go to the last page and pick **Death Movement**, then **Start Movement**.
 
 ## Read this first: how strong you need to be
 
