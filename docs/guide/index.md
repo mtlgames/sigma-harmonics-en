@@ -18,20 +18,22 @@ It is written for the English patch v1.0. Other versions may word things differe
 |---|---|---|
 | [Basics](basics.md) | Controls, map, time travel, Echoes, battles, saving, tips | None |
 | [Walkthrough: Prelude and Movement I](walkthrough/movement-1.md) | Where to go, at what hour, every Echo, battles | Clue names are folded away |
+| [Walkthrough: Movement II](walkthrough/movement-2.md) | The same, for the second case | Clue names are folded away |
 | [Super Reasoning](reasoning.md) | How the board works and how you are ranked | None |
 | [Hints and answers: Prelude and Movement I](reasoning/movement-1.md) | Step-by-step hints, then the solution | Answers are folded away |
+| [Hints and answers: Movement II](reasoning/movement-2.md) | The same, for the second case | Answers are folded away |
 
 Anything that gives away a clue or an answer sits behind a line you have to click. Hints come in steps: a nudge, a stronger
 hint, then the answer.
 
 ## Not written yet
 
-Movements II to VI, Hidden Movement III and Death Movement.
+Movements III to VI, Hidden Movement III and Death Movement.
 
 ## How this was checked
 
 The steps were played on the released v1.0 patch in an emulator, not on a real DS. Parts that come from the game's own files or
 text, and were not seen in play, are marked "from the game's files" or "from the in-game Glossary". Anything we could not
-settle is marked "not confirmed". No other guide was used.
+settle is marked "not confirmed". We read a few Japanese fan pages for leads, but nothing here rests on them alone.
 
 Words in bold are the exact words on the screen.

@@ -130,8 +130,17 @@ Obaba does not normally drink wine.
 
 ### Hints in the game
 
-The game holds five **Shard of Truth** hints for this case. We found No. 1. Where the others appear is not confirmed. You can read
-all five below, from the game's files.
+The game holds five **Shard of Truth** hints for this case. Each is a small blue-white light that shows only while you use **Sound Search**.
+
+| No. | Place | Hour |
+|---|---|---|
+| 1 | **Lifeline Kitchen** | 11:00 |
+| 2 | **Kurogami Mansion** (front steps, the upper part) | 9:00 |
+| 3 | **Kurogami Mansion** (front steps, the lower part) | Any |
+| 4 | **Living Room** | Any |
+| 5 | **Garden of Purity** | 9:00 |
+
+We picked up No. 1. The other places are from the game's files.
 
 <details>
 <summary>The five hints</summary>
@@ -195,5 +204,5 @@ You also unlock **Descent**, and your cards get their uses back. The game then o
 
 - We found no Echo that can be lost before you start **Super Reasoning**. Go back to the hour and look again, as long as a card can take you there.
 - The 9:00 scenes and the hints are easy to walk past. None are needed for rank S.
-- **Juuou** depends on your rank. You can replay the case from **Movements** in the **System** menu. Whether a better rank on a replay
-  still gives the card is not confirmed.
+- **Juuou** depends on your rank. You can replay the case from **Movements** in the **System** menu. Going by the game's files, a
+  replay still gives the card if you do not own it yet, and a worse rank never replaces your best one.

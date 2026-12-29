@@ -12,6 +12,7 @@
 - An arrow at the right end of the tray means there are more Echoes that way.
 - When you place an Echo, the ones after it slide left. Check the name at the bottom before you let go of the next.
 - When a ball has enough Echoes it clears, and the next question appears. Your answers decide which questions you get.
+- Later boards have several layers. Arrows at the bottom of the screen switch between them. An answered ball can also make a new Echo.
 - **Re-Reason** wipes the board and starts again. It costs nothing.
 
 The game does not tell you when you are wrong. It takes a wrong Echo, clears the ball and carries on with the same words.
@@ -31,3 +32,4 @@ A good rank makes the boss weaker, gives more SP and may give a new card. It is 
 | Chapter | Page |
 |---|---|
 | Prelude and Movement I | [Hints and answers](reasoning/movement-1.md) |
+| Movement II | [Hints and answers](reasoning/movement-2.md) |

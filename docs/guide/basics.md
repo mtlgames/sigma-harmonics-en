@@ -52,13 +52,28 @@ Choose **Sound Search**, wait for Sigma to raise his arms, then touch a spot on 
 | What you see | What it is |
 |---|---|
 | A glowing card standing on the floor | A Soul Shadow. It replays a scene from the past, and often gives Echoes. |
-| A small blue-white light on the floor | Usually a **Shard of Truth**, a hint. |
+| A small blue-white light on the floor | Usually a **Shard of Truth**, a hint. Later on, some are Echoes. |
 | The Great Clock | Time travel. |
 
 ![A Soul Shadow in the kitchen, and a small light near the bottom edge](img/light.png)
 
 You can only search what is on the screen, so walk close first. The lights only show while you are searching. The in-game Glossary adds that some
 evidence has no light at all, so search anywhere that looks suspicious.
+
+## How the mansion connects
+
+| From | Leads to |
+|---|---|
+| **Great Clock Chamber** | **Living Room**, **Lifeline Kitchen**, **Kurogami Mansion** (the front steps) |
+| **Living Room** | **Great Clock Chamber**, **Garden of Purity**, and the stairs to the upper floor |
+| **West Corridor** | **Finery Room**, **World Room** |
+| **Northwest Corridor** | **Moonlit Room**, **Heaven Room** |
+| **Northeast Corridor** | **Plum Blossom Room**, **Seven Sages Room** |
+| **East Corridor** | **Game Room** |
+| **Southeast Corridor** | **Snow-White Room**, **Mechanism Room** |
+| **Southwest Corridor** | **Guest Room**, **Mending Room** |
+
+The corridors form a ring: west, northwest, north, northeast, east, southeast, south, southwest. The upper floor opens in Movement II.
 
 ## The Great Clock and time travel
 
@@ -102,7 +117,25 @@ What to know:
 - A big red mark on the radar is a strong enemy that carries SP.
 
 If you lose to a boss, it is not the end. Neon asks if you want to redo the reasoning. Answer yes to go back to the board, or no to fight again.
-We did not check what happens when you lose a random battle.
+If you lose a random battle, you wake up in the **Great Clock Chamber** at the same hour. You keep all your Echoes.
+
+### Karma Ouma and Divine Spirits
+
+From Movement II on, special markers move about on the map.
+
+- A **Karma Ouma** is far stronger than anything else in the field. Neon warns you when one is near. Leave the room, or use a card.
+- The Divine Spirits are the opposite: you want to catch them. They hide, and test you with a contest. Winning refills card uses and more.
+
+### Cards in the field
+
+Your cards do more than change the hour. Open **Menu**, then **Shiki Cards**. Using one costs one use.
+
+| Effect | What it does | Cards we checked |
+|---|---|---|
+| **Insight** | Finds Soul Shadows | **Ryuujin**, **Orochi**, **Wakakoma** |
+| **Invisible** | Hides you for a while, so no Ouma attack | **Youshin**, **Inuboe** |
+| **Return** | Takes you to the **Great Clock Chamber** at once | **Gessei** |
+| **Stop** | Stops Karma Ouma and Divine Spirits for a moment | **Juuou** |
 
 ## SP
 
@@ -134,7 +167,7 @@ The tutorial calls these the "Song" and "God" buttons. On screen in v1.0 they re
 
 ## Saving
 
-Open **Menu**, then **System**, then **Save**. The game also offers to save after each Movement. (We saw both, but did not test a full save and load.) Save before you start **Super Reasoning** and before a
+Open **Menu**, then **System**, then **Save**. The game also offers to save after each Movement. Save before you start **Super Reasoning** and before a
 boss.
 
 You can replay a finished Movement from **Movements** in the **System** menu. It restarts from the beginning, and the
