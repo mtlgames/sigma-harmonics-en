@@ -9,8 +9,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   playing); every row of the menu, Notebook, Echo, Glossary, save/load, place-name and battle-bar tables on its own screen;
   the time change on the Great Clock, Super Reasoning in all chapters with a wrong answer, battles 1 and 119, a win's result
   window, both ways to lose, scenes of Movements III and IV.
-- **Only checked out of place:** credits and the Solution Rank pictures (put into another scene, not reached by playing).
-- **Not seen in game:** a correct solution with its rank, events 04088 04324 04354 04560 as played scenes, the save error
-  messages, a full playthrough, real hardware.
+- **Played for the guide, 2026-12-30:** all eight Movements to the end at rank S, with credits, rank screens and events 04088
+  04324 04354 04560. Death Movement needed a memory setup (one-hit foes, full HP, no random fights).
+- **Not seen in game:** ranks A, B and D, the save error messages, real hardware.
 - **Not used by the game:** 04388 04726 04985 06365 (docs/re/verify.md). Rows without a draw record: docs/text_unshown.tsv.
 - **Open:** the list of valid battle ids is unknown; issue #1 (font readability) waits for the reporter.
